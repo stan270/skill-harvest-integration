@@ -4,6 +4,12 @@
 
 Find and evaluate Agent Skills in a domain, combine their shared steps, and preserve useful differences as selectable approaches.
 
+## 状态 · Status
+
+v1.0 为稳定版，方法已闭环，后续只在实际使用中发现问题时修订，不按日程添加功能。
+
+v1.0 is stable and the workflow is complete, with future revisions limited to issues found in practice and no scheduled feature additions.
+
 ## 安装与使用 · Install and use
 
 将根目录的 `SKILL.md`、`references/` 和 `LICENSE` 放到 Agent 的 Skill 目录下，子目录命名为 `skill-harvest-integration`。按该环境的方式启用或调用。也可以直接让支持读取文件的 Agent 读取 [SKILL.md](SKILL.md) 及其引用。导演案例可单独阅读和使用。
