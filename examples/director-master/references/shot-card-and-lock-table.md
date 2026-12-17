@@ -1,35 +1,35 @@
-# 分镜卡与锁定表模板
+# Shot card and lock table templates
 
-## 分镜卡（每镜一行/一张，字段不可缺）
+## Shot card (one row or card per shot, all fields required)
 
-| 字段 | 写什么 |
+| Field | What to write |
 |---|---|
-| # / 时间 | 镜号；起止时间（如 0–3s），全片加总 = 总时长 |
-| 节拍/功能 | 观众在这镜新知道或新感到的东西；写不出就删这镜 |
-| 景别·角度·镜头 | 如 近景·低机位·35mm 感；竖屏注意横移读窄、纵深与升降更有效 |
-| 主体动作 | 主体的调度（谁动、往哪动、起止状态），不只写镜头 |
-| 运镜 | 一个主运镜：类型、方向、速度、起始帧 → 结束帧；两个运镜必须写触发点 |
-| 不变项 Holds | 本镜内绝不许变的东西：尺度参照、屏幕方向、道具位置、服装状态 |
-| 接 | 与下一镜的接法：硬切/遮挡/匹配剪辑/闪白/续写/推镜穿越/穿门洞/媒介转变 |
-| 声音 | 本镜声音：对白（原文）、环境音、SFX、BGM 进出点、剪点落在哪个声音/动作上 |
-| 时长 | 本镜秒数，与时间列一致 |
+| # / Time | Shot number and start/end times (e.g. 0–3s). Sum across the film = total duration |
+| Beat/function | What the audience newly learns or feels in this shot. Cut the shot if you cannot say |
+| Shot size · Angle · Lens | E.g. close-up · low camera · 35mm feel. In portrait framing, lateral movement reads as narrow. Depth and vertical moves work better |
+| Subject action | Subject blocking (who moves, where, start and end states) beyond the camera description |
+| Camera movement | One primary move with type, direction, speed, starting frame → ending frame. Two moves require a trigger point |
+| Holds | What must never change in this shot — scale reference, screen direction, prop position, wardrobe state |
+| Transition | Join to next shot — hard cut/occlusion/match cut/white flash/continuation/push-through/doorway passage/medium change |
+| Sound | Dialogue (verbatim), ambience, SFX, BGM entry and exit points, sound/action on which the cut falls |
+| Duration | Seconds for this shot, consistent with the time column |
 
-## 资产锁定表（第 3 步产物）
+## Asset lock table (step 3 output)
 
-每个素材一行：
+Use one row per asset.
 
-| 标签 | 角色/职责 | 生效时间 | 保留（必须继承） | 不许继承 |
+| Label | Role/responsibility | Effective time | Preserve (must inherit) | Never inherit |
 |---|---|---|---|---|
-| 参考图 1 | 滑雪者身份参考 | 全片 | 五官、脸型、高马尾 | 背景、光线 |
-| 参考图 2 | 服装参考 | 全片 | 粉色头盔、拼色冲锋衣、黑裤 | 姿势 |
+| Reference image 1 | Snowboarder identity reference | Whole film | Facial features, face shape, high ponytail | Background, lighting |
+| Reference image 2 | Wardrobe reference | Whole film | Pink helmet, color-block shell jacket, black pants | Pose |
 
-规则：
-- 一个人只绑一个身份源；服装、脸、体型、角色不许跨人串绑
-- 引用参考时写明沿用和排除的元素，并按目标工具要求映射为有效的素材标签。
-- 完整人物参考默认继承全部可见服装与体征，用户明确缩小范围才例外
+Apply these rules.
+- Bind only one identity source per person. Never cross-bind wardrobe, faces, builds or roles between people.
+- When citing references, specify elements to inherit and exclude. Map them to valid asset labels as required by the target tool.
+- By default inherit all visible clothing and physical traits from a complete character reference unless the user explicitly narrows the scope.
 
-## 连续性锁清单（按片勾选，只锁相关的）
+## Continuity lock checklist (select only relevant items per film)
 
-身份与人数 / 服装与状态变化点 / 道具归属与位置 / 地理与轴线（谁在谁左、门朝哪开）/ 屏幕方向与视线 / 主体尺度 / 光向与色板 / 材质 / 声线与台词 / 受保护的源 footage 区间。
+Identity and headcount / wardrobe and state change points / prop ownership and position / geography and axis (who is left of whom, which way the door opens) / screen direction and eyelines / subject scale / light direction and palette / materials / voice and lines / protected source footage intervals.
 
-空间易错的场次（多机位同一地点、正反打），先做白模/平面站位图再拍（film-director 的 blender-previz 思路），成片对着站位图查。
+For scenes prone to spatial errors (multiple cameras at one location, shot/reverse shot), create a white model or overhead blocking diagram before shooting (film-director's blender-previz approach). Check the finished film against the blocking diagram.

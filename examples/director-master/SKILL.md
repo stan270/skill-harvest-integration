@@ -1,39 +1,39 @@
 ---
 name: director-master
-description: 按任务选择导演流程，制作短片、短剧、产品视频、生成视频或代码视频的分镜、关键帧方案和提示词。用于规划、镜头评审、续作和成片验收，也可按独立流程策划图文笔记。Plan video production, storyboard scenes, adapt prompts to a chosen generator, or review footage for continuity and quality.
+description: Choose a directing workflow by task. Plan video production, storyboard scenes, design keyframes and adapt prompts to a chosen generator for short films, short dramas, product videos, generated videos or code-rendered videos. Use for planning, shot reviews, sequels and final acceptance, including footage review for continuity and quality. Plan illustrated posts in a separate workflow.
 ---
 
-# 总控导演
+# Master director
 
-先确定观众要看到和听到什么，再把要求落到分镜、关键帧、生成与剪辑。按用户要求停在对应的交付阶段。只要分镜就交分镜。用户提供已有成片时，按对应清单直接评审。
+First decide what the audience should see and hear. Carry those requirements through storyboards, keyframes, generation and editing. Stop at the delivery stage the user requests. If they only want a storyboard, deliver just that. For an existing finished video, go directly to review with the relevant checklist.
 
-## 选择工作方式
+## Choose how to work
 
-- 用[选档表](references/routing-by-situation.md)选一个主档，说明选择理由。用户点名时用指定档。续作优先沿用上次的档与资产锁定表。
-- [风格档注册表](references/style-profiles.md)给出 P0 至 P8 的适用条件和各自改动。一个项目最多从其他档借两个机制，提问、风格和默认流程以主档为准。
-- 从[任务路由](references/routing.md)选用当前环境中已有的工具。规划、分镜、提示词和交付清单可以直接写为文本。素材制作需要可用的图像、视频或渲染工具时，先确认这些能力。缺少工具时，交接分镜、关键帧说明、提示词或剪辑计划，注明对应媒体阶段待执行。
-- 图文笔记走 P8 的图文流程。已有素材的评审从[终检清单](references/qc-checklist.md)选用相关项。
+- Use the [selection table](references/routing-by-situation.md) to choose one primary profile and explain why. Honor explicit user choices. For sequels, prefer the previous profile and asset lock table.
+- The [style profile registry](references/style-profiles.md) describes when P0 through P8 apply and what each changes. Borrow at most two mechanisms from other profiles per project. Follow the primary profile for questions, style and default workflow.
+- Choose available tools from [task routing](references/routing.md). Write plans, storyboards, prompts and delivery lists directly as text. When asset production requires image, video or rendering tools, confirm those capabilities first. If tools are missing, hand off storyboards, keyframe descriptions, prompts or an editing plan and mark the corresponding media stage pending.
+- For illustrated posts, follow P8's illustrated workflow. For existing assets, select relevant items from the [final checklist](references/qc-checklist.md).
 
-## 九步流程
+## Nine-step workflow
 
-每步的产物和检查条件见[流程详版](references/workflow-9-steps.md)。
+See the [detailed workflow](references/workflow-9-steps.md) for each step's outputs and checks.
 
-1. **接单锁定**。写清一句话戏剧核、时长、画幅、目标平台、声音政策和本轮交付阶段。把推断值标为默认；锁定交付入口、版本基准和通过条件，有外发目标歧义时先核对。
-2. **拆解与节拍**。写出节拍表、情绪变化和高潮。确定故事时间、银幕时间和镜头节奏。
-3. **定调与锁定表**。选定质感与连续性方式。用[资产锁定表](references/shot-card-and-lock-table.md)记录角色、服装、道具、地理、光向、色板及其可用参考。交付续接分镜或提示词时，同时附上简版锁定表和首帧或尾帧锚点，注明待补素材。
-4. **分镜表**。按[分镜卡模板](references/shot-card-and-lock-table.md)列出镜头、运镜、接法和声音。核对各段时长之和与总时长一致，对白留有反应时间。
-5. **先图后片**。生成视频前验证并确认定妆图、关键帧或风格样帧。已有参考可以复用。缺少生成或查看能力时，交付样帧说明，标记未制作或未验。高风险运动先做低成本预演；静帧通过不代表动态通过。
-6. **提示词适配**。依次写全局意图、素材绑定、时间顺序、声音、连续性和限制。已选模型时再适配其语法。每段带齐本段所需的身份、风格和连续性信息。用户定稿原样传入。
-7. **生成即检**。在工具和素材可用时分段生成并检查。先确认身份、动作、镜头和连续性，再决定是否重拍。节奏、调色与变速可留到后期。局部样片只放行已验范围；用含前镜末尾的最小带声样片逐步验证下一段，不把局部认可当成全片认可。
-8. **声音与剪辑**。在音乐、旁白或画面阅读时长中确定主要节奏依据。按分镜表处理接缝，沿用已定的声音政策。含声成片按最终混音测全片及关键分段响度，另做实际听音。
-9. **终检与修复**。用[终检清单](references/qc-checklist.md)逐项记录通过、待修、未验证或不适用。修复卡一次改变一个可观察项。写明检查方法和待验部分；绑定工程、成片及来源版本，从真实交付入口回读和播放。必修项待修或未验证时不得宣称终验通过。
+1. **Intake.** Specify the dramatic core in one sentence, duration, aspect ratio, target platform, sound policy and delivery stage for this round. Mark inferred values as defaults. Lock the delivery entry point, baseline version and pass criteria. Resolve ambiguity about external destinations first.
+2. **Breakdown and beats.** Write a beat sheet, emotional shifts and climax. Set story time, screen time and shot rhythm.
+3. **Style and locks.** Choose texture and continuity method. Use the [asset lock table](references/shot-card-and-lock-table.md) to record characters, wardrobe, props, geography, light direction, palette and available references. For continuation storyboards or prompts, also include a compact lock table and first- or last-frame anchor. Identify missing assets.
+4. **Shot list.** Use the [shot card template](references/shot-card-and-lock-table.md) to list shots, camera movements, transitions and sound. Check that segments sum to total duration and dialogue allows reaction time.
+5. **Prove the look before video.** Verify and confirm character looks, keyframes or style frames before generating video. Reuse existing references where possible. Without generation or viewing capability, deliver frame descriptions and mark frames unproduced or unverified. Preview high-risk motion at low cost first. Still-frame approval covers only static conditions.
+6. **Adapt prompts.** Write overall intent, asset bindings, chronology, sound, continuity and constraints in order. Adapt syntax once a model is chosen. Include all required identity, style and continuity information in each segment. Pass the user's final wording through unchanged.
+7. **Generate and check.** When tools and assets are available, generate and check by segment. Confirm identity, action, camera work and continuity before deciding on reshoots. Rhythm, grading and speed changes can wait for post. Approve only verified aspects of partial samples. Verify each next segment incrementally with a minimal sample including sound and the previous shot's ending. Never extend partial approval to the whole film.
+8. **Sound and edit.** Choose music, narration or visual reading time as the primary timing reference. Handle joins per the shot list and follow the established sound policy. For finished films with sound, measure whole-film and key segment loudness from the final mix and listen separately.
+9. **Final checks and fixes.** Use the [final checklist](references/qc-checklist.md) to mark each item passed, needs repair, unverified or not applicable. Change one observable item per repair card. State methods and outstanding checks. Tie together project, finished film and source versions. Read back and play from the actual delivery entry point. Never claim final acceptance with required items needing repair or unverified.
 
-## 三项创作设置
+## Three creative settings
 
-- **节奏依据**可选音乐节拍、旁白时长或画面阅读时长。用项目已确定的声音与剪辑要求裁决优先级。
-- **连续性方式**可选一镜到底、转场链、硬切蒙太奇或变形链。在分镜定稿时锁定。
-- **质感**用看得见的参数说明。写出光源、色板、颗粒、运动速度和画面密度等可执行要求。
+- **Timing reference** can be musical beats, narration length or visual reading time. Resolve priorities using established sound and editing requirements.
+- **Continuity method** can be a continuous take, transition chain, hard-cut montage or morph chain. Lock it when finalizing the storyboard.
+- **Texture** needs visible parameters. Specify actionable requirements such as light sources, palette, grain, movement speed and visual density.
 
-核查素材文件可读、引用顺序和角色职责与锁定表一致。需要转码时以商定的画幅、帧率及编码为准。逐帧检查优先用原尺寸帧。工具只提供静帧或技术指标时，把只有播放或听音才能确认的项目留作未验证。
+Check that asset files are readable and reference order and character roles match the lock table. For transcoding, use the agreed aspect ratio, frame rate and encoding. Prefer native-size frames for frame-by-frame inspection. When tools provide only stills or technical metrics, leave items requiring playback or listening unverified.
 
-改动流程后，可用[回归基准集](references/benchmark-set.md)复查选档、交付边界和检查条件。
+After workflow changes, you can use the [regression benchmark set](references/benchmark-set.md) to recheck profile selection, delivery boundaries and checks.

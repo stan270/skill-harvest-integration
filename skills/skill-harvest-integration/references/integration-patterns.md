@@ -1,81 +1,81 @@
-# 整合模式：骨架＋风格档＋选档
+# Integration patterns for a shared workflow, style profiles and selection
 
-## 对齐方法（提炼共识）
+## Align workflows to extract consensus
 
-1. 把各家流程逐步抄出（只抄步骤名与产物），按语义对齐成阶段矩阵：行是候选 skill，列是阶段
-2. 每列取交集 = 通用骨架的一步；只有一家有的列先放进「差异登记」，不删
-3. 骨架每步补齐三件：产物、关卡、出处（哪几家有这步）
-4. 元共识单独提：多家反复出现的立场（写作纪律、验证态度、架构方式）写进总控硬规则
+1. Copy out each workflow step by step (step names and outputs only). Align steps by meaning in a matrix with candidate skills as rows and stages as columns.
+2. Take the intersection in each column as a shared step. Put columns unique to one source in the differences register first. Do not delete them.
+3. Complete each shared step with its output, gate and provenance (which sources include it).
+4. Extract broader consensus separately. Turn recurring principles across sources (writing discipline, verification practices, architectural approaches) into hard rules for the master skill.
 
-## 差异登记维度（按领域增减，导演领域实例）
+## Dimensions for recording differences (adapt by domain, directing example)
 
-覆盖范围（全程/单环）｜绑定对象（单模型/多模型/无关）｜验证方式（脚本量测/清单审计/人眼对照）｜交互方式（先提问/先默认/双模式）｜产物形态（提示词/计划/成片）
+Coverage (end to end/single stage) | Model dependency (single model/multiple models/model independent) | Verification (scripted measurement/checklist audit/visual comparison) | Interaction (ask first/default first/dual mode) | Output (prompt/plan/finished film)
 
-## 风格档模板（每档一节）
+## Style profile template (one section per profile)
 
 ```
-## P<n> <档名>（源 <skill 名>）
-- 触发：什么情形用它（写成可判定的条件，不写感觉）
-- 改写：它改写骨架的哪几步、怎么改
-- 独有机制：别家没有、借走能用的机制
-- 代价：什么时候不该用它
+## P<n> <profile name> (source <skill name>)
+- Trigger: when to use it (testable conditions, no subjective impressions)
+- Overrides: which shared steps change and how
+- Unique mechanisms: reusable mechanisms absent from other sources
+- Cost: when to avoid this profile
 ```
 
-## 选档与组合
+## Selecting and combining profiles
 
-- 选档表：情形（按优先级排序）→ 主档 → 常借模块；agent 接单时自动匹配，用一句话报明选档与理由，用户可改口
-- 组合规则：1 个主档＋≤2 个借用模块；只借机制不借立场/审美
-- 冲突裁决顺序：用户既定规矩 ＞ 用户当场点名 ＞ 主档规则 ＞ 通用骨架默认
-- 禁配组合要显式写出（机制层面互斥的两档，如「作者风格选镜」与「功能配方选镜」）
-- 系列/续作沿用上一作的主档与锁定产物，不重选
+- Selection table — situation (in priority order) → primary profile → frequently borrowed modules. The agent automatically matches at intake and states the choice and reason in one sentence. The user can change it.
+- Combine 1 primary profile with ≤2 borrowed modules. Borrow mechanisms only, leaving principles and aesthetics with the source.
+- Resolve conflicts in descending order of precedence — standing user rules > current explicit user choice > primary profile rules > shared defaults.
+- Explicitly list forbidden combinations where two profiles have mutually exclusive mechanisms, such as shot selection by auteur style versus functional formula.
+- For series and sequels, reuse the previous work's primary profile and locked outputs without reselecting.
 
-## 组装架构（路由式）
+## Routing architecture
 
 ```
 <master-skill>/
-├── SKILL.md            # 总控：流程骨架＋关卡＋选档协议＋路由表＋硬规则
+├── SKILL.md            # Master: shared steps, gates, selection protocol, routing table and hard rules
 └── references/
-    ├── workflow.md         # 骨架详版（每步产物与关卡）
-    ├── templates.md        # 各步产物模板
-    ├── qc-checklist.md     # 终检清单与修复格式
-    ├── style-profiles.md   # 风格档注册表
-    └── routing-by-situation.md  # 自动选档表
+    ├── workflow.md         # Detailed workflow (outputs and gates for each step)
+    ├── templates.md        # Output templates by step
+    ├── qc-checklist.md     # Final checklist and fix format
+    ├── style-profiles.md   # Style profile registry
+    └── routing-by-situation.md  # Automatic selection table
 ```
-主文件保持可快速加载；任何一档的深度内容不许塞回主文件。
+Keep the main file quick to load. Never put detailed profile content back into it.
 
-## 验证
+## Verification
 
-- 宿主支持自动发现时，在独立的新会话里分别发起两类请求。正例用用户自己的领域描述，预期选中目标 Skill。反例属于相邻场景但超出适用范围，预期不选中目标 Skill。两类请求都省略 Skill 名称，并用宿主的选择记录或加载记录核对结果。按主要使用场景补充用例。
-- 宿主支持显式调用时，另开新会话用技能名或文件路径测试，核对是否加载目标 Skill。自动触发和显式调用分别记录。宿主不支持相应方式或无法观察选中结果时，标「未验证」并写明原因。只能读文件时，检查入口与引用可读。
-- 落盘校验清单：frontmatter 合法（name/description 齐全）、SKILL.md 里引用的每个 references 文件真实存在、内部相对链接可达、主文件未超软上限（约 20KB，超了先溢出再交付）
-- 用真实小任务核对方案选择、必要的借用机制及冲突处理。按[回归基准集](benchmark-set.md)记录实际证据。
-- 实例：director-master（2026-12-02，整合 8 个导演 skill：9 步骨架＋P0–P8 风格档）
+- When the host supports automatic discovery, issue two types of requests in separate fresh sessions. For the positive case, describe the domain in the user's own terms and expect the target skill to be selected. For the negative case, use an adjacent scenario outside its scope and expect no selection of that skill. Omit the skill name in both and check the host's selection or loading records. Add cases for major use scenarios.
+- When explicit invocation is supported, open another fresh session and test by skill name or file path. Check whether the target loaded. Log automatic and explicit invocation separately. If the host lacks the method or selection cannot be observed, mark “Unverified” and explain why. With file access alone, check that the entry point and references are readable.
+- Check saved files for valid frontmatter (both name and description), existence of every references file cited in SKILL.md, working internal relative links and compliance with the main file's soft limit (about 20KB, move excess content out before delivery).
+- Use a small real task to check profile selection, necessary borrowed mechanisms and conflict resolution. Record actual evidence per the [regression benchmark set](benchmark-set.md).
+- Example — director-master (2026-12-02, integrating 8 directing skills into 9 shared steps and profiles P0–P8).
 
-触发记录可存入总控 Skill 的回归基准集，每条请求单独记一行。
+Trigger records can go into the master skill's regression benchmark set, one row per request.
 
-| 日期、宿主及版本 | Skill 版本 | 调用方式 | 请求原话 | 预期选中情况 | 实际选中情况 | 结果及依据 |
+| Date, host and version | Skill version | Invocation | Exact request | Expected selection | Actual selection | Result and basis |
 |---|---|---|---|---|---|---|
-| <日期、宿主、版本> | <版本或提交> | <自动正例／自动反例／显式> | <原话> | <选中／不选中> | <选中／未选中／不可观察／未执行> | <通过／失败／未验证，附可观察记录或受限原因> |
+| <date, host, version> | <version or commit> | <automatic positive/automatic negative/explicit> | <original wording> | <selected/unselected> | <selected/unselected/unobservable/not run> | <passed/failed/unverified with observable record or reason for limitation> |
 
-## 变体对比（关键分歧点专用）
+## Comparing variants for key disagreements only
 
-骨架切法、风格档划分、选档优先级这类「多解」问题，不一稿定案：
-- 出 ≤3 个有界变体，每个写清：切法一句话、覆盖了哪些来源、代价是什么
-- 变体只动分歧点，其余部分共用，不整份重写
-- 用户点选后落盘；未被选的变体不留档（避免日后混淆），只在交付说明里提一句弃选理由
+For questions with multiple solutions, such as stage boundaries, profile grouping or selection priorities, avoid settling on the first draft.
+- Present ≤3 bounded variants. For each, describe the division in one sentence, list sources covered and state the cost.
+- Vary only the disputed point and share the rest. Avoid rewriting the entire document.
+- Save after the user chooses. To avoid future confusion, keep no files for rejected variants. Briefly explain rejections in the delivery notes only.
 
-## 来源记录（放进总控 Skill 的参考文件）
+## Source record in the master skill's references
 
-| 来源 | 读取日期 | 提交或版本 | 许可 | 使用方式 |
+| Source | Date read | Commit or version | License | Use |
 |---|---|---|---|---|
-| <仓库或文件路径> | YYYY-MM-DD | <固定提交、版本或未知> | <许可或待确认> | <参考思路、引用或改编的具体内容> |
+| <repository or file path> | YYYY-MM-DD | <pinned commit, version or unknown> | <license or pending confirmation> | <specific ideas consulted, material quoted or adapted> |
 
-复查更新时优先看版本差异。发布时给引用和改编内容保留适用的著作权声明、许可与署名，按许可注明修改。来源或许可暂时查不到时保留现状记录，先交付可确认的部分。
+When checking updates, look at version differences first. At publication, retain applicable copyright notices, licenses and credits for quoted and adapted content. Indicate modifications as the license requires. Where sources or licenses are temporarily unavailable, preserve the current record and deliver the verifiable parts first.
 
-## 改写已有 skill 的纪律（guarded apply）
+## Editing existing skills (guarded apply)
 
-整合若需动用户已装的 skill：
-1. 先备份原文件到该 skill 目录下 `backup-YYYYMMDD/`，并在交付说明里写明恢复方法
-2. 给出 diff 提案（改哪几行、为什么），用户批准才写
-3. 写后回读校验改动落地、其余部分未动
-4. 默认只改本流程自建的 skill；官方/外来 skill 除非用户点名，一律只读不改
+If integration requires editing a user-installed skill:
+1. First back up the original files to `backup-YYYYMMDD/` inside that skill's directory and explain restoration in the delivery notes.
+2. Propose a diff identifying lines and reasons. Write only after user approval.
+3. Read back the files to verify that changes took effect and everything else stayed untouched.
+4. By default, edit only skills created by this workflow. Treat official and external skills as read-only unless the user explicitly names them.

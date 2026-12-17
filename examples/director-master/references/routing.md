@@ -1,22 +1,22 @@
-# 按任务选择工具
+# Choose tools by task
 
-先确认用户需要哪种产物，再使用当前环境中能完成它的工具。Markdown 表格可承载规划、分镜、锁定表和评审记录。下表的外部工具和上游技能均可按需选用。
+Confirm the deliverable first, then use tools available in the current environment that can produce it. Markdown tables can hold plans, storyboards, lock tables and review records. Use the external tools and upstream skills below as needed.
 
-| 任务 | 所需能力 | 缺少对应能力时的交接产物 |
+| Task | Required capability | Handoff when unavailable |
 |---|---|---|
-| 规划、分镜、镜头设计、提示词审阅 | 按[流程详版](workflow-9-steps.md)与[分镜卡](shot-card-and-lock-table.md)起草和检查 | 直接交付相应的文本和表格 |
-| 定妆、关键帧或风格样帧 | 图像生成与查看，或使用用户提供的样帧 | 逐镜说明样帧内容、参考素材和检查条件 |
-| 视频生成或编辑 | 用户选定且当前可调用的工具，支持所需端点与素材格式 | 分段提示词、素材绑定、时序，以及生成后的检查项 |
-| 代码视频 | 项目使用的渲染器，例如 Remotion 或浏览器 | 时间线、镜头卡及渲染和验收说明 |
-| 成片审查 | 媒体播放、原尺寸抽帧或元数据读取，按[终检清单](qc-checklist.md)使用 | 记录可从素材或计划确认的事项，其他标为未验证 |
-| 剪辑与技术交付 | 剪辑器或转码工具，支持用户要求的画幅、帧率和输出格式 | 带时间码的剪辑表、音频方案与导出参数 |
-| 图文笔记 | P8 的选题、风格和版式规划，按需使用图像、排版工具 | 给出视觉母版说明、逐页内容和发布文案 |
+| Planning, storyboarding, shot design, prompt review | Draft and check per the [detailed workflow](workflow-9-steps.md) and [shot card](shot-card-and-lock-table.md) | Deliver corresponding text and tables directly |
+| Character looks, keyframes or style frames | Image generation and viewing or user-supplied frames | Describe frame content, reference assets and checks for each shot |
+| Video generation or editing | User-selected tool currently available with required endpoints and asset formats | Segment prompts, asset bindings, timing and post-generation checks |
+| Code-rendered video | Project renderer such as Remotion or a browser | Timeline, shot cards, rendering and acceptance instructions |
+| Finished film review | Media playback, native-size frame extraction or metadata reading per the [final checklist](qc-checklist.md) | Record what assets or plans confirm and mark the rest unverified |
+| Editing and technical delivery | Editor or transcoder supporting requested aspect ratio, frame rate and output format | Timecoded edit list, audio plan and export settings |
+| Illustrated posts | P8 topic, style and layout planning with image and layout tools as needed | Visual master specifications, page-by-page content and publication copy |
 
-需要目标模型语法时，按可用资料核查引用格式、时长、输入类型和输出限制。没有模型资料时交付通用提示词并标注尚待核实的参数。
+When target model syntax is needed, check reference formats, duration, input types and output limits against available documentation. Without model documentation, deliver generic prompts and mark parameters awaiting verification.
 
-## 来源钉版（2026-12-02 读取时各仓 HEAD，复查更新先比此表，没变的仓不重读）
+## Source pins (repository HEADs read on 2026-12-02, compare here first for updates and skip unchanged repositories)
 
-| 来源仓 | 提交 | 提交日期 | 上游许可 |
+| Source repository | Commit | Commit date | Upstream license |
 |---|---|---|---|
 | [wuwangzhang1216/DirectorSKILL](https://github.com/wuwangzhang1216/DirectorSKILL/tree/c65ae0d144) | c65ae0d144 | 2026-08-31 | MIT |
 | [smixs/visual-skills](https://github.com/smixs/visual-skills/tree/61a60d317f) | 61a60d317f | 2026-11-06 | CC BY 4.0 |

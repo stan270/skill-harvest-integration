@@ -1,32 +1,32 @@
-# 项目适配门（v0）
+# Project fit gates (v0)
 
-## 盘点、验真与去重
+## Inventory, verification and deduplication
 
-先记录目标项目的需求、已有能力、技术栈、规矩和硬约束，每项附项目文件或用户要求作为依据。按候选类目核对原始来源、内容和可接入入口，以「规范来源＋候选标识」合并重复项。记录核验日期和可确认的版本，按[已筛名单规则](search-and-screen.md#已筛名单防重复劳动)核对历史筛除结论。
+First record the target project's needs, existing capabilities, technology stack, rules and hard constraints. Support each with project files or user requirements. For each candidate category, check the original source, content and available integration entry points. Merge duplicates by canonical source plus candidate identifier. Record the verification date and verifiable version. Check previous exclusions under the [prior exclusion rules](search-and-screen.md#prior-exclusions).
 
-## 通用项目适配门
+## General project fit gates
 
-每项按表记 0 或 1 分，附证据链接或文件路径。证据缺失记「0 · 未核验」，列出待核对项。分数汇总适配证据，硬约束与安全否决优先。
+Score each item 0 or 1 per the table and attach evidence links or file paths. For missing evidence, record “0 · Unverified” and list outstanding checks. Scores summarize evidence of fit. Hard constraints and safety vetoes take precedence.
 
-| 门 | 维度 | 1 分 | 0 分 |
+| Gate | Dimension | 1 point | 0 points |
 | --- | --- | --- | --- |
-| 一 · 静态 | **需求适配** | 指明项目内至少一个已确认缺口及受影响的流程步骤，并有证据表明候选能补足。 | 无具体需求、现有能力已覆盖，或候选能力缺证据。 |
-| 一 · 静态 | **技术栈与既定规矩** | 逐条对照目标项目的技术栈、接口与既定规则，且硬约束均已满足。 | 至少一项硬约束冲突或未核验，列出冲突证据或待核对项。 |
-| 一 · 静态 | **接入成本** | 已列出需改动的步骤或文件、依赖、工时及回退成本，且各项均在本轮预算和资源约束内。 | 已确认超出约束，或仍有必需改动或成本待估。 |
-| 二 · 结构 | **维护底线** | 候选的接口、用法和限制可核对，且项目有明确的维护归属、更新和退出路径，满足项目已定底线。 | 任一项缺失，或与项目维护要求冲突。 |
-| 二 · 安全 | **安全底线** | 完成适用的只读安全检查，并核对数据流与权限符合项目约束，未发现待裁定或应否决的命中。 | 检查未完成，或出现待裁定、应否决的命中。 |
+| 1 · Static | **Needs** | Identify at least one confirmed project gap and affected workflow step, with evidence the candidate fills it. | No specific need, existing coverage or insufficient evidence of capability. |
+| 1 · Static | **Stack and standing rules** | Check the target stack, interfaces and established rules individually. All hard constraints are met. | At least one hard constraint conflicts or remains unverified. List evidence of conflicts or pending checks. |
+| 1 · Static | **Integration cost** | List steps or files to change, dependencies, labor hours and rollback costs. All fit this round's budget and resource constraints. | Confirmed overrun or required changes or costs still awaiting estimates. |
+| 2 · Structure | **Maintenance baseline** | Interfaces, usage and limits are verifiable. The project has clear maintenance ownership, update and exit paths that meet its established minimums. | Any missing item or conflict with maintenance requirements. |
+| 2 · Safety | **Safety baseline** | Applicable read-only safety checks are complete, data flows and permissions meet project constraints, and no findings require a decision or veto. | Checks incomplete or findings require a decision or veto. |
 
-- **门一**。确认不满足项目硬约束时筛出，记具体条款。硬约束待核验时补证，未补证前保持静态核验。
-- **门二**。按[安全静态检查](search-and-screen.md#安全静态检查)核对执行入口、记录证据并处置命中。结构或维护不过时降为仅参考，明确违反项目维护底线时筛出。
-- **门三**。与目标项目相似的使用证据和小试跑只影响推荐序。记录试装失败或未测的情况，可用性与接入状态以实际证据为准。
+- **Gate 1.** Exclude confirmed violations of project hard constraints and record the specific clauses. Seek evidence for unverified constraints. Stay at static verification until it is available.
+- **Gate 2.** Use the [static safety checks](search-and-screen.md#static-safety-checks) to inspect execution entry points, record evidence and address findings. Downgrade structural or maintenance failures to reference only. Exclude clear violations of the project's maintenance baseline.
+- **Gate 3.** Evidence from similar projects and small trial runs affect recommendation order only. Record failed or unattempted trial installations. Base usability and integration status on actual evidence.
 
-## 开源工具试点类目示例
+## Pilot category example for open-source tools
 
-回官方源仓核对 README、实际源码，以及构建清单、可执行入口或官方发布物中的至少一项。按「规范源仓 URL＋工具子路径」去重。合集仓分别核对子工具，镜像合并，独立维护且发布物不同的 fork 分开。索引和教程留作线索。钉提交 SHA 或与源码对应的发布版本，星数和近期更新只辅助安排阅读顺序。
+Check the official source repository's README, actual source code and at least one of its build manifests, executable entry points or official release artifacts. Deduplicate by canonical source repository URL plus tool subpath. Check each tool in collections separately, merge mirrors and separate independently maintained forks with distinct artifacts. Keep indexes and tutorials as leads. Pin a commit SHA or release version corresponding to the source. Use stars and recent updates only to help prioritize reading.
 
-| 示例证据 | 在项目里怎么判 |
+| Example evidence | How to assess it for the project |
 | --- | --- |
-| **License** | 查钉版许可原文，记 SPDX 标识或原文名称、类型、商用与修改、分发或托管义务。确认无适用许可或明确禁止本次用途时一票否决。授权未明的材料只留来源链接作参考。 |
-| **部署成本** | 查 Docker 或原生安装路径、必需运行时和服务、CPU／内存／磁盘及付费依赖，逐项与目标项目的环境及预算对照。核心用例必须调用付费 API，且无可完成同一用例的本地或免费路径时一票否决。 |
-| **维护活跃度** | 记录默认分支最近实质提交及发布日，取近 90 天内最新且已满 30 天的最多 3 条非机器人 Issue，记录维护者首次有效回复用时。最近提交不超过 180 天且至少一条在 30 天内获回复时，记为有活跃证据。无公开样本时标未核验。若仓库已归档或实质提交与正式发布（如有）均超过 365 天，且查过官方公告与 fork 后没有持续维护的继任项目或兼容 fork，则一票否决。 |
-| **文档、重叠与安全** | 核对安装、配置、最小用例和预期、故障排查四项是否齐全。逐项对照项目现用工具及版本。只读检查实际安装运行入口、依赖和容器，可引用与该版本相关的 OpenSSF Scorecard 结果补充证据，记覆盖版本与日期。 |
+| **License** | Check the original license at the pinned version. Record SPDX identifier or original name, type and obligations for commercial use, modification, distribution or hosting. Veto if no applicable license exists or the intended use is explicitly prohibited. Keep only source links for reference where permission is unclear. |
+| **Deployment cost** | Check Docker or native installation paths, required runtimes and services, CPU, memory, disk and paid dependencies individually against the target environment and budget. Veto if the core case requires a paid API and no local or free route can complete the same case. |
+| **Maintenance activity** | Record the latest substantive default branch commit and release date. Take up to 3 newest non-bot issues from the last 90 days that are at least 30 days old. Record time to the first meaningful maintainer response. Mark evidence of activity if the latest commit is at most 180 days old and at least one issue received a response within 30 days. Mark unverified without public samples. Veto if the repository is archived or if substantive commits and official releases (if any) are all over 365 days old, provided checks of official announcements and forks find no actively maintained successor or compatible fork. |
+| **Documentation, overlap and safety** | Check completeness in four areas — installation, configuration, minimal case with expectations, and troubleshooting. Compare individually with the project's current tools and versions. Inspect actual installation and runtime entry points, dependencies and containers read-only. Relevant OpenSSF Scorecard results may supplement evidence. Record version coverage and date. |

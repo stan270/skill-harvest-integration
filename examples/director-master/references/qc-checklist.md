@@ -1,79 +1,79 @@
-# 终检清单与修复卡
+# Final checklist and repair cards
 
-## 终检清单（第 9 步逐项过，交付报告引用本清单结论）
+## Final checklist (check each item in step 9 and cite conclusions in the delivery report)
 
-使用已有素材和工具逐项验证。只交付规划时检查时间、文字和连续性要求，成片检查标为不适用。需要成片却暂时无法查看或测量时，将对应项标为未验证。每项记录对象/版本、时码或范围、方法、证据、结论（通过/待修/未验证/不适用）；不适用须说明为何不在本轮范围，不能用来代替缺失证据。必修项待修或未验证时阻断终验通过；允许交付明确标注的待验样片或文本方案。
+Verify each item with available materials and tools. For planning-only delivery, check timing, text and continuity requirements and mark finished-film checks not applicable. When a finished film is required but cannot yet be viewed or measured, mark corresponding items unverified. Record subject/version, timecode or scope, method, evidence and conclusion (passed/needs repair/unverified/not applicable) for each. Explain why inapplicable items fall outside this round's scope. Never use that status for missing evidence. Required items needing repair or unverified block final acceptance. Clearly labeled samples awaiting verification or text plans may be delivered.
 
-**局部验收边界**
-- [ ] 记录局部批准的版本、镜头/时码、已验维度、锁定项、未验维度及下一段范围；局部通过不等于全片通过
-- [ ] 高风险运动先低成本预演；新段用含上一镜末尾和动作结果的最小样片检查；新接缝及后续镜头单独验收，不借用首段结论
-- [ ] 修复或扩展后复查受影响范围和相邻接缝；未受影响的证据仍需与当前版本建立对应
+**Partial acceptance boundaries**
+- [ ] Record the locally approved version, shots/timecodes, verified dimensions, locked items, unverified dimensions and scope of the next segment. Partial approval does not cover the entire film.
+- [ ] Preview high-risk motion at low cost first. Check new segments with a minimal sample including the previous shot's ending and action result. Accept new joins and later shots separately without carrying over the first segment's conclusions.
+- [ ] After repairs or extensions recheck affected scope and adjacent joins. Map even unaffected evidence to the current version.
 
-**结构与时长**
-- [ ] 时间段连续无重叠无缺口，加总 = 总时长
-- [ ] 台词/旁白在段内说得完，留了听与反应的时间
-- [ ] 第 0 帧是设计过的画面（短视频：有动态/冲突或钩子闪前）
+**Structure and duration**
+- [ ] Intervals are continuous without overlaps or gaps. Sum = total duration.
+- [ ] Dialogue/narration fits inside each segment with time to listen and react.
+- [ ] Frame 0 is deliberately designed (short videos feature motion/conflict or a flash-forward hook).
 
-**连续性**
-- [ ] 人物身份、人数、服装、道具归属全程不串
-- [ ] 地理、轴线、屏幕方向、视线一致；地理在动作前建立过
-- [ ] 光向、色板、主体尺度无跳变
-- [ ] 接缝逐个验过：接法与分镜表一致，无突兀硬切（设计内的除外）
+**Continuity**
+- [ ] Character identities, headcount, wardrobe and prop ownership stay consistent throughout.
+- [ ] Geography, axis, screen direction and eyelines agree. Establish geography before action.
+- [ ] Light direction, palette and subject scale have no abrupt jumps.
+- [ ] Check every join against the shot list's transition. No jarring hard cuts except by design.
 
-**镜头与动作**
-- [ ] 每镜只有一个主运镜，起止与速度如卡执行
-- [ ] 动作因果成立：反应在触发之后（先听见再回头、先受力再倒）
-- [ ] 无肢体变形、道具消失/换边、元素越出场景容器
-- [ ] 方向、尺度、固定/运动机位、参照物及出框点符合镜头意图；动作到达可读结果才切镜
-- [ ] 使用档案时核对原片时码、动作完整性、原生分辨率/画幅、标记及出处；交付分辨率不冒充片源清晰度
+**Shots and action**
+- [ ] Each shot has one primary camera move with start, end and speed as specified on the card.
+- [ ] Action follows cause and effect. Reactions follow triggers (hear before turning, take a hit before falling).
+- [ ] No limb distortion, disappearing props, props switching sides or elements leaving their scene container.
+- [ ] Direction, scale, fixed/moving camera, reference objects and exit point match shot intent. Cut only once the action produces a readable result.
+- [ ] For archival material, verify original timecodes, complete action, native resolution/aspect ratio, markings and provenance. Never present delivery resolution as source clarity.
 
-**声音**
-- [ ] 声音政策执行到位（BGM/对白/环境音口径与锁定一致）
-- [ ] 技术响度依交付需求检查（如 LUFS、峰值）。声音内容与听感经实际播放确认。
-- [ ] 含声成片完成[分段响度检查](#分段响度检查)，最轻动作和高潮均有测量与听音证据；全片 LUFS 通过不能代替分段通过
+**Sound**
+- [ ] Apply sound policy with BGM/dialogue/ambience consistent with locked decisions.
+- [ ] Check technical loudness per delivery requirements (e.g. LUFS, peaks). Confirm audio content and perceived sound through actual playback.
+- [ ] Finished films with sound pass [segment loudness checks](#segment-loudness-checks), with measurement and listening evidence for both quietest action and climax. Whole-film LUFS compliance alone cannot establish segment passes.
 
-**技术交付**
-- [ ] 分辨率、帧率、编码符合项目约定。
-- [ ] 需要网页渐进播放时，检查容器是否支持快速起播。例如 MP4 的 moov 需置于文件头部。
-- [ ] 抽帧核验看的是原尺寸帧，不是缩小拼图
-- [ ] [版本与真实入口检查](#版本与真实入口检查)完成，工程、成片、音轨、封面/署名（如适用）同一批准版本，真实交付入口可用
+**Technical delivery**
+- [ ] Resolution, frame rate and encoding match project agreements.
+- [ ] For progressive web playback, check container support for fast start. For example, MP4 needs moov at the beginning of the file.
+- [ ] Inspect extracted frames at native size. Avoid reduced contact sheets for verification.
+- [ ] Complete [version and actual delivery checks](#version-and-actual-delivery-checks). Project, finished film, audio tracks and cover/credits (if applicable) share the same approved version. The actual delivery entry point works.
 
-## 分段响度检查
+## Segment loudness checks
 
-适用于本轮要求的含声成片；明确静音项目不适用。只交付规划时列出待测段与判据，不报告实测值。
+Apply to finished films with sound required this round. Explicitly silent projects are exempt. For planning alone, list segments to measure and criteria without reporting measured values.
 
-1. 从最终混音导出物量测，不以独立音轨或早期样片替代。按最终时间线选全片、旁白代表段、最轻的关键动作段、高潮/最大声段以及必要的转场；覆盖已知薄弱段，并记录起止时码、用途和预期动态。
-2. 在同一测量方法、音轨和口径下记录分段 integrated LUFS（I）、true peak（dBTP；工具不支持时注明未验证）、全片指标及关键段间差值（LU）。极短或门限下无有效 integrated 读数的段，注明不可用，改用适合的 momentary/short-term 指标或听音，不混用不同口径计算差值。
-3. 判据优先采用用户/平台约定；未给出时记录项目目标、预期动态与异常复查条件，不把单一 LUFS 或段间差值作为所有项目统一门槛。大差值触发检查而非机械拉平；旁白可懂、关键动作可辨、高潮有力度且无非预期削波。用普通扬声器按接收方常见音量实际试听，不以数值代替听感。
-4. 重混、剪辑或编码后，从新导出物重测全片、受影响段和接缝，记录新旧值与听音结论。无法测量/试听则分别标未验证；不得填入猜测数值。
+1. Measure the final mix export. Never substitute individual tracks or early samples. Use the final timeline to select the whole film, representative narration, quietest key action, climax/loudest passage and necessary transitions. Cover known weak passages. Record start and end timecodes, purpose and expected dynamics.
+2. Using the same measurement method, audio track and conventions, record segment integrated LUFS (I), true peak (dBTP, mark unverified if unsupported), whole-film metrics and differences between key segments (LU). If a segment is too short or below threshold for a valid integrated reading, mark it unavailable. Use suitable momentary/short-term metrics or listening instead. Never calculate differences across incompatible measures.
+3. Prioritize user/platform criteria. Without them, record project targets, expected dynamics and conditions for reviewing anomalies. Never impose one LUFS or intersegment difference threshold on all projects. Investigate large differences without automatically flattening dynamics. Narration must be intelligible, key actions distinguishable and the climax impactful, with no unintended clipping. Listen on ordinary speakers at a typical recipient volume. Numbers cannot replace listening.
+4. After remixing, editing or encoding, remeasure the whole film, affected segments and joins on the new export. Record old and new values and listening conclusions. Mark unavailable measurements and listening separately as unverified. Never enter guesses.
 
-可用 FFmpeg `ebur128=peak=true` 测量；以下只是命令模板（将起止值和路径替换为实际值，`DURATION` 为秒数，不是结束时码；必要时明确选择交付音轨）：
+FFmpeg `ebur128=peak=true` can measure loudness. These commands are templates only. Substitute actual timing values and paths. `DURATION` is elapsed seconds, distinct from the end timecode. Explicitly select the delivery audio track when necessary.
 
 ```sh
 ffmpeg -hide_banner -nostats -i "final.mp4" -map 0:a:0 -af ebur128=peak=true -f null -
 ffmpeg -hide_banner -nostats -ss START -t DURATION -i "final.mp4" -map 0:a:0 -af ebur128=peak=true -f null -
 ```
 
-记录：`版本 | 起止时码 | 音轨 | 用途/目标 | I (LUFS) | true peak (dBTP) | 差值 (LU，注明参照段) | 方法/日志 | 听音证据 | 结论`。
+Record `version | start/end timecodes | track | purpose/target | I (LUFS) | true peak (dBTP) | difference (LU, identify reference segment) | method/log | listening evidence | conclusion`.
 
-## 版本与真实入口检查
+## Version and actual delivery checks
 
-- 建立交付清单：批准版本 ID、工程入口与重跑命令/配置、实际素材和音轨版本（路径及可取得的 SHA-256 或等效内容标识）、导出参数、成片文件名/字节数/内容标识、封面和署名表版本（如适用）、交付链接或路径。多规格导出分别记录，署名/来源时码绑定各自最终时间线。
-- 核对工程实际引用而非只看文件名；重跑或检查可复现的输入和配置。工程若仍引用旧混音、旧资产或旧时码，标待修；无法验证重跑则标未验证，不声称可复现。只交成片且未约定工程交付时，工程交付可不适用，但已承诺的工程/成片一致性不可省略。
-- 外发前核对目标服务、账号/权限、目录、文件及覆盖/发布授权；不猜测、不绕过权限。上传后从接收方实际链接或路径回读文件名、字节数和可取得的内容标识并与本地清单核对；字节数相等不单独证明内容一致。
-- 按实际使用方式打开真实入口，验证权限、起播、跳转或下载（按交付要求）及播放/听音。只有本地播放、上传回执、HTTP 成功或链接存在，不等于接收方可用；无法代表接收方权限或设备验证时明确标未验证，写清已验身份和环境。
-- 入口失败先区分文件损坏/版本、链接目标/权限、播放器/编码/渐进播放等问题，修复后用同一真实入口复验，不盲目重发。任何工程、混音、导出或入口变更使关联旧证据失效；更新清单并重验受影响项。未完成必修项不标最终交付通过。
+- Build a delivery manifest with approved version ID, project entry point and rerun command/configuration, actual asset and audio versions (paths and available SHA-256 or equivalent content identifiers), export parameters, finished filename/byte count/content identifier, cover and credits sheet versions (if applicable), and delivery link or path. Record each export specification separately. Bind credit/source timecodes to each final timeline.
+- Check actual project references beyond filenames. Rerun or inspect reproducible inputs and configuration. Mark old mix, asset or timecode references as needing repair. When reruns cannot be verified, mark unverified and make no reproducibility claim. For finished-film-only delivery without agreed project delivery, project delivery may be inapplicable. Always check any promised project/film consistency.
+- Before external delivery verify destination service, account/permissions, directory, file and authorization to overwrite/publish. Never guess or bypass permissions. After upload read back the filename, byte count and available content identifiers from the recipient's actual link or path and compare with the local manifest. Equal byte counts alone cannot prove identical content.
+- Open the actual entry point as it will be used. Verify permissions, startup, seeking or downloading (per delivery requirements), playback and listening. Local playback, an upload receipt, HTTP success or link existence alone cannot establish recipient access. Where recipient permissions or equipment cannot be represented, explicitly mark unverified and specify the identity and environment checked.
+- If access fails, first distinguish file corruption/version, link destination/permissions and player/encoding/progressive playback issues. After repair retest through the same actual entry point. Avoid blind resends. Any project, mix, export or entry point change invalidates related old evidence. Update the manifest and recheck affected items. With outstanding mandatory checks, withhold final delivery approval.
 
-## 修复卡（每处问题一张）
+## Repair card (one per issue)
 
 ```
-范围：<时间码或镜头号>
-基准版本与已验维度：<工程/成片版本及证据>
-不动：<范围外必须保持一致的元素>
-现状：<问题在画面上长什么样>
-目标：<修好后可观察的状态>
-禁止捷径：<不许用的假修法，如放大裁切盖瑕疵、无理由换风格、改用户已锁定的内容>
-复验：<受影响范围、相邻接缝、版本与证据更新；未验证项>
+Scope: <timecode or shot number>
+Baseline version and verified dimensions: <project/finished film version and evidence>
+Keep unchanged: <elements outside scope that must remain consistent>
+Current state: <what the issue looks like on screen>
+Target: <observable state after repair>
+Forbidden shortcuts: <false fixes such as zooming and cropping to conceal flaws, changing style without reason or changing user-locked content>
+Recheck: <affected scope, adjacent joins, version and evidence updates, unverified items>
 ```
 
-规则：一次只改一个变量；先修结构与动作、再修表面；改完先验范围外一致性，再验目标本身；同一问题修两轮不好，停下来把选项摆给用户，不许无限重抽。
+Change one variable at a time. Fix structure and action before surface details. After each change, check consistency outside scope before verifying the target itself. If two repair rounds fail on the same issue, stop and present options to the user. Never reroll indefinitely.

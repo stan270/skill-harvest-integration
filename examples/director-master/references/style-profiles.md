@@ -1,64 +1,64 @@
-# 风格档注册表（保留差异，不磨平）
+# Style profile registry (preserve distinctions)
 
-通用 9 步是骨架；风格档是「同一套骨架的不同打法」。每个项目在接单步选 **1 个主档**，可再借 **≤2 个模块**（见文末组合规则）。每档写明：触发情形、它改写 9 步中的哪几步、独有机制、代价。
+The general 9 steps provide the shared workflow. Profiles apply it in different ways. At intake choose **1 primary profile** per project and optionally borrow **≤2 modules** (see combination rules below). Each profile specifies triggers, which of the 9 steps it changes, unique mechanisms and costs.
 
-## P0 通用档（默认）
-- 触发：用户没点名、任务情形不明确，或多档都沾边时
-- 打法：9 步原样执行，表盘按题材常规拨
-- 独有机制：无，胜在稳
+## P0 General (default)
+- Trigger when the user names no profile, the task is unclear or several profiles overlap.
+- Follow all 9 steps unchanged and use conventional settings for the genre.
+- No unique mechanism. Its strength is reliability.
 
-## P1 导演作者档（源 cinematic-director）
-- 触发：用户点名导演或影片风格，或系列短片需要统一的视觉叙事。
-- 改写：第 2 步加入潜台词拆解。第 3 步选一个风格参照，记录可执行的景别、光线、运动和剪辑参数。可用的上游风格参数或交付模式见[来源表](routing.md)。
-- 独有机制：一份风格参数贯穿分镜、关键帧与剪辑。
-- 代价：规划最重（13 步），赶工的单段视频别用全套
+## P1 Auteur (source cinematic-director)
+- Trigger when the user names a director or film style or a short film series needs consistent visual storytelling.
+- Add subtext analysis to step 2. In step 3 choose one style reference and record actionable shot size, lighting, motion and editing parameters. See the [source table](routing.md) for available upstream style parameters or delivery modes.
+- Carry one set of style parameters through storyboards, keyframes and editing.
+- This requires the most planning (13 steps). Avoid the full process for a rushed single segment.
 
-## P2 戏剧优先档（源 visual-skills）
-- 触发：剧情/情绪驱动的片子——短剧、漫剧、故事短片；或用户抱怨「画面好看但没戏」「提示词一堆形容词不出效果」
-- 改写：第 2 步检查欲望、障碍、空间、视线和节奏是否齐备，按 Walter Murch 的六条剪辑标准判断剪点。第 6 步用用户或目标工具需要的语言写提示词，每镜检查环境压力、身体微动作和一个可拍的细节。
-- 独有机制：形容词黑名单执行最严；输出形态 A–F（单提示词/多段/分镜表/提示词审计/导演阐述/JSON）
-- 代价：纯视觉奇观、无剧情的片子用它属于杀鸡用牛刀
+## P2 Drama first (source visual-skills)
+- Trigger for plot- or emotion-driven films such as short dramas, motion comics and narrative shorts, or complaints like “Beautiful images but no drama” or “The prompt is full of adjectives and nothing works.”
+- In step 2 check for desire, obstacle, space, eyelines and rhythm. Judge cut points by Walter Murch's six editing criteria. In step 6 write prompts in the language required by the user or target tool. Check environmental pressure, physical micro-movements and one filmable detail per shot.
+- Enforce the strictest adjective blacklist. Output formats A–F (single prompt/multiple segments/storyboard table/prompt audit/director's statement/JSON).
+- This is excessive for pure visual spectacle without a plot.
 
-P2 的场景公式和三细节检查翻译、改编自 Serge Shima 的 [visual-skills](https://github.com/smixs/visual-skills/tree/61a60d317f)，相关改编按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。见[原始署名声明](https://github.com/smixs/visual-skills/blob/61a60d317f/NOTICE)。
+P2's scene formula and three-detail check are translated and adapted from Serge Shima's [visual-skills](https://github.com/smixs/visual-skills/tree/61a60d317f). The relevant adaptations are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [original attribution notice](https://github.com/smixs/visual-skills/blob/61a60d317f/NOTICE).
 
-## P3 实拍工业档（源 film-director）
-- 触发：多镜头叙事短片且**空间连续性易翻车**（同一地点多机位、正反打、进出回忆）；转场是成片关键；音效要求真实
-- 改写：第 1 步估算时间和花费。第 4 步选转场接法并写进「接」列。第 5 步前用白模或平面站位图确认站位、朝向和机位。第 8 步按声音政策使用素材并核实其许可。
-- 独有机制：接法库包括遮挡、穿门洞、推镜穿越、续写、首尾帧过渡、媒介转变、闪白和匹配剪辑。按站位图检查成片并记录实际偏差。
-- 代价：前期最重；单段 10 秒视频不启用白模，只借接法库
+## P3 Live-action production (source film-director)
+- Trigger for multi-shot narrative shorts with **high spatial continuity risk** (multiple cameras at one location, shot/reverse shot, entering or leaving flashbacks), critical transitions or realistic sound effect requirements.
+- Estimate time and cost in step 1. Choose transitions in step 4 and enter them in the “Transition” column. Before step 5, confirm positions, facing and camera placement with a white model or overhead blocking diagram. In step 8 use assets according to sound policy and verify licenses.
+- The transition library includes occlusion, doorway passage, push-through, continuation, first/last-frame transitions, medium changes, white flashes and match cuts. Check the finished film against the blocking diagram and record actual deviations.
+- This requires the most preproduction. For a single 10-second video, skip the white model and borrow only the transition library.
 
-## P4 代码量测档（源 video-director）
-- 触发：代码渲染视频（Remotion/HTML/Canvas→MP4）、产品宣传、数据故事、解说片；用户在意「可复现、可量化验收」
-- 改写：第 1 步确定时钟、连续性、质感及哪些节点需要用户评审。第 4 步给出结构化时间线，按项目格式交付。第 9 步用可用工具检查时间线、响度、闪帧、冻结帧和首帧，并进行独立审片。
-- 独有机制：FACTS 纪律——数字/对比/「第一」类主张上屏必须有出处文件；修复后范围外逐帧 diff 必须像素一致
-- 代价：只适用于代码视频；生成模型视频套它属于错配
+## P4 Code and measurement (source video-director)
+- Trigger for code-rendered video (Remotion/HTML/Canvas→MP4), product promos, data stories, explainers or users who value reproducibility and measurable acceptance.
+- In step 1 set the clock, continuity, texture and user review points. In step 4 deliver a structured timeline in the project format. In step 9 use available tools to check timeline, loudness, flash frames, frozen frames and the first frame. Conduct an independent screening too.
+- Apply FACTS discipline. On-screen numbers, comparisons and “first” claims require source files. After fixes, frame-by-frame diffs outside the repair scope must show pixel identity.
+- Applies only to code-rendered video. Unsuitable for model-generated video.
 
-## P5 产品配方档（源 video-shotcraft）
-- 触发：产品/功能宣传片（App、工具、实物产品），卖点是功能演示
-- 改写：第 2 步按功能整理演示清单。第 4 步把每个卖点映射到对应镜头，按节奏与重点排序。有配方库时从中选镜。第 5 步先确定风格样帧。
-- 独有机制：通过镜头证明产品功能。现有工具支持工程导出时，可按需要交付可编辑时间线。
-- 代价：只服务产品片；叙事片套配方会出广告味
+## P5 Product formula (source video-shotcraft)
+- Trigger for product/feature promos (apps, tools, physical products) that sell through feature demonstrations.
+- In step 2 list demos by function. In step 4 map each selling point to a shot and order by rhythm and emphasis. Select shots from a formula library when available. Establish a style frame first in step 5.
+- Demonstrate product functions through shots. Deliver an editable timeline as needed when available tools support project export.
+- Limited to product films. Applying formulas to narratives makes them feel like ads.
 
-## P6 审计深耕档（源 seedance-2.5-director）
-- 触发条件见[选档表](routing-by-situation.md#选档表)的 P6 条目。
-- 改写：第 3 步资产锁定表执行到最严（label｜职责｜生效时间｜保留｜不许继承）；第 6 步按模式不变量写（续写分清 prepend/append 锚首/尾帧；编辑写「位置＋目标＋操作＋生效时间」）；第 9 步走逐项审计清单
-- 独有机制：模式不变量库；台词容量按时长逐段核算
-- 代价：模型语法取决于目标工具。换模型时沿用锁定表和审计法，并按新工具核实提示词语法。
+## P6 Detailed audit (source seedance-2.5-director)
+- See P6 in the [selection table](routing-by-situation.md#selection-table) for triggers.
+- Apply the strictest asset lock table in step 3 (label | responsibility | effective time | preserve | never inherit). In step 6 follow mode invariants (for continuation distinguish prepend/append and anchor first/last frames respectively, for editing specify “location + target + operation + effective time”). In step 9 audit item by item.
+- Use a library of mode invariants and calculate dialogue capacity by duration for each segment.
+- Model syntax depends on the target tool. When switching models, keep the lock table and audit method and verify prompt syntax against the new tool.
 
-## P7 镜头专科档（源 shot-director）
-- 触发：卡点不在流程而在**镜头本身**——运镜写不清、镜头感不对、要逐镜复刻或逐镜评审
-- 改写：只接管第 4 步，按「观众该感到什么」选运镜，核对 pan 与 truck、zoom 与 dolly 等易混术语。每镜写明主体动作、景别、角度、镜头、运镜和节奏限制。记录运镜的起帧、止帧、速度及不变项。
-- 独有机制：三时钟；评审用同一套镜头语言给时间码级意见
-- 代价：不管生成、声音政策和剪辑，不能独立当主档跑全片——作主档时只用于「镜头设计」单任务，作模块时可借给任何主档
+## P7 Shot specialist (source shot-director)
+- Trigger when **the shot itself** is the bottleneck, such as unclear movement descriptions, the wrong camera feel, or a need for shot-by-shot recreation or review.
+- Take over only step 4. Choose camera movement by what the audience should feel. Check frequently confused terms such as pan versus truck and zoom versus dolly. Specify subject action, shot size, angle, lens, movement and rhythm constraints per shot. Record movement start and end frames, speed and holds.
+- Use three clocks. Give timecode-level review notes in the same shot vocabulary.
+- Excludes generation, sound policy and editing. Cannot independently lead a whole film. As primary, use only for a standalone shot design task. Any primary profile may borrow it as a module.
 
-## P8 图文提案档（源 xhs-visual-director）
-- 触发：图文笔记或多页图文，尤其是用户希望先看几个方向再定稿。
-- 产出：先确认选题、受众与发布目标。方向未定时给出最多三套方案，例如优先吸引点击、便于收藏或强调质感。选定方向后给出视觉母版，写明字号、色板、网格、封面和每页任务。最后交付逐页内容、版式及发布文案，有图像和排版工具时可一并出图。
-- 独有机制：用一份视觉母版统一封面和内容页。
-- 代价：方向提案需要额外确认。用户已给出明确风格时直接做母版。
+## P8 Illustrated proposal (source xhs-visual-director)
+- Trigger for illustrated posts or multi-page image and text layouts, especially when the user wants several directions before finalizing.
+- Confirm topic, audience and publishing goal first. If direction is open, offer up to three options, e.g. attracting clicks, encouraging saves or emphasizing visual polish. Once chosen, provide a visual master specifying type sizes, palette, grid, cover and each page's purpose. Finally deliver page-by-page content, layouts and publication copy. With image and layout tools available, you can include rendered images.
+- Unify cover and content pages through one visual master.
+- Direction proposals require extra confirmation. Go directly to the master when the user supplies a clear style.
 
-## 组合规则（防打架）
+## Combination rules to prevent conflicts
 
-- 主档只能一个；模块最多借两个，且必须写明借哪一步的什么（如「主档 P2，借 P3 的接法库、P6 的锁定表」）
-- 冲突裁决：提问策略听主档（P8 的多问 vs 其他档的最少问，不混用）；提示词语言听执行档（P2/P6 优先于通用习惯，但用户定稿永远优先）；QA 方式可叠加（脚本量测＋人眼对照不冲突）；风格镜头（P1）与配方选镜（P5）不可同用——一个是作者风格、一个是产品功能，混用必打架
-- 借模块不借世界观：只借机制（接法库、锁定表、三时钟、配方卡），不借该档的默认审美
+- Use only one primary profile and borrow at most two modules. Specify what you borrow and from which step (e.g. “Primary P2, borrowing P3's transition library and P6's lock table”).
+- Resolve conflicts by following the primary profile's questioning strategy (never mix P8's many questions with other profiles' minimal questions). Follow the executing profile for prompt language (P2/P6 override general habits, user-finalized wording always wins). QA methods can combine (scripted measurement and visual comparison are compatible). Never combine style-driven shots (P1) with formula selection (P5). Auteur style and product function conflict as selection criteria.
+- Borrow mechanisms only (transition library, lock table, three clocks, formula cards). Leave the profile's worldview and default aesthetics behind.

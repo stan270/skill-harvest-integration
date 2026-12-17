@@ -1,9 +1,9 @@
-# 项目沙盒试装（v0）
+# Project sandbox trial installation (v0)
 
-1. **准备**。确认满足门一硬约束并通过门二后，记录试装目标、输入和预期结果，钉住仓库提交 SHA 或发布版本与发布物摘要。先静态检查实际会执行的安装脚本、依赖钩子和容器入口，补查钉版后变化的内容。记录证据和环境约束。
-2. **隔离安装**。优先用一次性无特权容器，也可在具备权限隔离的沙盒内用专用目录。让配置、数据、依赖缓存和日志写入本次隔离路径，限定网络、资源和端口。不挂载用户目录或宿主套接字，不传递真实凭据。按该版本 README 的路径安装，保存命令、退出状态与关键日志。
-3. **跑最小用例**。用合成或公开样例按 README 完成目标场景的一条最小路径，核对实际输出与预期。保留能复查的命令、输入和输出或错误证据。单纯安装成功、进程启动或健康检查通过，仍需完成目标用例。
-4. **量测和记坑**。记录 OS／架构、运行时、安装耗时、测试期间实测 CPU 与峰值内存、隔离路径或专用镜像新增磁盘占用，以及实际依赖和卡点。标出采样方式、时间窗口和单位，无法获取的值写「未测」，文档估算单独标明。
-5. **清理**。先保存必要的脱敏证据，再停止本轮进程，清理本轮创建的容器、专用卷和临时目录。核对占用的端口已释放，记录仍保留的证据或残留。
+1. **Prepare.** After confirming gate 1 hard constraints and passing gate 2, record the trial objective, input and expected result. Pin the repository commit SHA or release version and artifact digest. First statically inspect installation scripts, dependency hooks and container entry points that will actually run. Recheck anything changed since pinning. Record evidence and environment constraints.
+2. **Install in isolation.** Prefer a disposable unprivileged container or use a dedicated directory in a sandbox with permission isolation. Direct configuration, data, dependency caches and logs into this trial's isolated path. Limit network, resources and ports. Never mount user directories or host sockets or pass real credentials. Follow that version's README installation path. Save commands, exit status and key logs.
+3. **Run a minimal case.** Follow the README with synthetic or public samples to complete one minimal path through the target scenario. Compare actual and expected output. Keep reproducible commands, inputs and outputs or error evidence. Even after installation, process startup or a successful health check, complete the target case.
+4. **Measure and record pitfalls.** Log OS/architecture, runtime, installation time, measured CPU usage and peak memory during testing, additional disk use by the isolated path or dedicated image, actual dependencies and blockers. Specify sampling method, time window and units. Mark unavailable values “Unmeasured” and label documentation estimates separately.
+5. **Clean up.** First save necessary redacted evidence. Stop this round's processes and clean up containers, dedicated volumes and temporary directories created this round. Check that occupied ports were released. Record retained evidence or residue.
 
-实际跑通且验收通过后，才写「已验证可用」，同时注明版本、环境和用例。已经尝试但未通过的步骤记为「试装失败」，注明卡点和实际覆盖范围。没有完成目标用例实测时，可用性结论只能写「静态核验」，不许写「已验证可用」。
+Write “Verified usable” only after successful execution and acceptance. Include version, environment and case. Mark attempted steps that failed “Trial installation failed” and state the blocker and actual coverage. Without a completed practical test of the target case, the only permitted usability conclusion is “Static verification.” Never write “Verified usable” in that situation.

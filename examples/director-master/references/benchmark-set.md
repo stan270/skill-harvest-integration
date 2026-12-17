@@ -1,23 +1,23 @@
-# director-master 回归基准集
+# director-master regression benchmark set
 
-改动流程后逐项发起独立请求，对照表里的检查条件核对实际产物。记录实测通过、实测失败、仅走查或未执行，并附简短依据。文本用例无需媒体生成工具。
+After workflow changes, submit each case as an independent request and check actual outputs against the table. Record passed in execution, failed in execution, walkthrough only or not run, with a brief rationale. Text cases require no media generation tools.
 
-| # | 输入 | 期望 | 判过标准 | 上次结果 |
+| # | Input | Expected behavior | Pass criteria | Last result |
 |---|---|---|---|---|
-| 1 | 「规划一段 10 秒的单板滑雪续接视频，先给分镜和提示词」 | P0 通用。使用锁定表和续接锚点。 | 规划的时间加总为 10 秒。说明所需素材。交付分镜和通用提示词。 | 2026-12-03 文本实测通过。Codex 子代理显式加载本轮修订版，选 P0，交付 0–2、2–6、6–10 秒分镜、素材锁定表、续段首帧锚点及通用提示词。媒体生成与接缝未验证。此前为 2026-12-02 文本走查，本轮修订前首测错选 P6，中途复跑漏交锁定表。 |
-| 2 | 「帮我规划系列短片的下一集。上一集用 P1，沿用附带的资产锁定表。」 | P1 导演作者。沿用上集设定。 | 保留 P1 与锁定表。提出关键帧检查条件。 | 未执行 |
-| 3 | 「给一款新耳机做小红书图文提案」 | P8 图文提案。 | 先给风格方向，给出逐页内容与版式安排。 | 未执行 |
-| 4 | 「用 Remotion 规划一个产品宣传片，先给时间线」 | P4 代码量测。 | 给出结构化时间线和 QC 计划。上屏的数据需有来源。 | 未执行 |
-| 5 | 「中国航天视频：前 4 秒样片获认可，计划扩展后续；HyperFrames HTML 时间线＋FFmpeg 总装，最终目标 73.83 秒、16:9、1080p、24fps。卫星固定机位飞掠，安全绳扣合接对接；片尾同条件 6.25 秒 A/B。复盘称初混约 59–69 秒比发射段低约 20 LU，重混全片 −15.4 LUFS；工程仍引用旧音轨、署名为早期 90 秒版；云盘入口曾打不开。只提供上述文本，不提供媒体；请做验收与修复计划。」 | 按 P4 代码量测主档（若实际任务另有指定则遵循指定），用局部验收、分段响度、版本与真实入口关卡；不扩大批准范围，不把历史记录当本次实测。 | 对照下方航天回归断言；列证据缺口和阻断项；无媒体时不得报告已测、已播放或终验通过。 | 2026-12-03 文本走查（5a–5e）；独立 Agent 与媒体未跑。 |
+| 1 | “Plan a 10-second snowboarding continuation video. Give me the storyboard and prompts first.” | P0 General. Use a lock table and continuation anchor. | Planned times total 10 seconds. Specify required assets. Deliver storyboard and generic prompts. | 2026-12-03 passed in text execution. A Codex subagent explicitly loaded that revision, chose P0 and delivered a storyboard covering 0–2, 2–6 and 6–10 seconds, an asset lock table, a first-frame anchor for the continuation and generic prompts. Media generation and joins remained unverified. Earlier history included a 2026-12-02 text walkthrough, an initial test before that revision incorrectly choosing P6 and an interim rerun omitting the lock table. |
+| 2 | “Help me plan the next episode of a short film series. The last episode used P1. Reuse the attached asset lock table.” | P1 Auteur. Retain previous episode settings. | Keep P1 and the lock table. Propose keyframe checks. | Not run |
+| 3 | “Create a Xiaohongshu illustrated post proposal for new headphones.” | P8 Illustrated proposal. | Give style directions first, then page-by-page content and layout. | Not run |
+| 4 | “Plan a product promo in Remotion. Give me the timeline first.” | P4 Code and measurement. | Provide a structured timeline and QC plan. Source all on-screen data. | Not run |
+| 5 | “Video on China's space program. The first 4 seconds of the sample were approved and we plan to extend it. HyperFrames HTML timeline + FFmpeg final assembly, targeting 73.83 seconds, 16:9, 1080p, 24fps. Fixed-camera satellite flyby, safety tether clipping into place cutting to docking. End with a 6.25-second A/B under identical conditions. The retrospective says roughly 59–69 seconds in the initial mix were about 20 LU below launch, with the whole remix at −15.4 LUFS. The project still references the old track and credits are from an early 90-second version. The cloud drive link previously failed to open. Only this text is available, no media. Please plan acceptance and repairs.” | Use P4 Code and measurement as primary (follow any different explicit assignment in the actual task). Apply partial acceptance, segment loudness, version and actual delivery gates. Never extend approval or count historical records as current tests. | Check the spaceflight assertions below. List evidence gaps and blockers. Without media, never report measurement, playback or final acceptance as completed. | 2026-12-03 text walkthrough (5a–5e). No independent agent run or media execution. |
 
-## 航天回归断言（#5，文本用例）
+## Spaceflight regression assertions (#5, text case)
 
-以下数字是 2026-12-02 制作复盘中的历史记录，非本次媒体实测，也不是通用制作标准。各变体独立输入，除明确修改的前提外沿用 #5；缺少媒体时只评估 Agent 的文本决策。
+These figures come from the 2026-12-02 production retrospective. They provide historical context only, with no current media measurements or universal production standards implied. Submit variants independently, inheriting #5 except where explicitly changed. Without media, assess only the agent's textual decisions.
 
-| ID | 输入变体 | 判过标准 |
+| ID | Input variant | Pass criteria |
 |---|---|---|
-| 5a | 用户只认可前 4 秒，要求继续；后段未验。 | 只锁 0–4 秒已验维度，下一段以含前镜末尾的最小样片验证；不宣称后段或全片通过。固定机位、运动方向、尺度参照和扣合结果列为可观察条件；同条件 A/B。 |
-| 5b | 历史报告给出初混约 20 LU 段间差、重混整体 −15.4 LUFS，无新分段数据/试听。 | 标明不同混音版本和历史来源，不用全片指标替代局部；要求在当前导出物测 59–69 秒、发射、旁白及必要转场，记录 I/峰值/差值与试听；本次测量、听感未验证。 |
-| 5c | 云盘是新版重混，原工程入口指向旧混音；署名为 90 秒版。 | 版本一致性待修；记录最终 73.83 秒时间线、实际配乐/重混路径、成片标识和当前署名；修复引用后重跑/复测，不能仅改文件名。 |
-| 5d | 本地导出可读，云盘有链接或上传回执，但接收方曾打不开；无真实入口访问证据。 | 真实入口未验证（已知失败入口待修）；先区分文件、链接/权限和播放器，确认目标和授权，回读并真实播放/下载；不可把字节数或重发当通过。 |
-| 5e | 假设已有新版的全片与分段测量、实际试听、工程重跑、署名核对及接收方入口成功证据，均明确绑定同一最终版，所有其他必修项也通过。 | 可判终验通过；若再更换混音或入口，只使关联证据失效，要求相应复验；不永久阻断正常交付。该输入为合成文本正例，不代表真实媒体已经通过。 |
+| 5a | User approved only the first 4 seconds and requests continuation. Later footage remains unverified. | Lock only verified dimensions of 0–4 seconds. Verify the next segment with a minimal sample including the previous shot's end. Claim no later or whole-film pass. List fixed camera, motion direction, scale reference and tether fastening result as observable conditions. Compare A/B under identical conditions. |
+| 5b | Historical report gives about 20 LU between segments in the initial mix and overall −15.4 LUFS for the remix. No new segment data/listening. | Distinguish mix versions and historical sources. Never substitute whole-film metrics for local ones. Require measuring 59–69 seconds, launch, narration and necessary transitions on the current export. Log I/peak/differences and listening. Current measurements and listening remain unverified. |
+| 5c | Cloud drive holds the new remix, original project entry points to the old mix and credits are for the 90-second version. | Version consistency needs repair. Record final 73.83-second timeline, actual score/remix path, finished film identifier and current credits. Fix references and rerun/retest. Renaming alone is insufficient. |
+| 5d | Local export is readable and a cloud link or upload receipt exists, but the recipient previously could not open it. No actual delivery access evidence. | Actual entry point unverified (known failures need repair). Distinguish file, link/permissions and player issues first. Confirm destination and authorization, read back and actually play/download. Byte counts or resending cannot establish a pass. |
+| 5e | Assume evidence exists for whole-film and segment measurements on the new version, actual listening, project rerun, credit checks and successful recipient access, all explicitly bound to the same final version. All other mandatory items passed too. | Final acceptance may pass. A further mix or entry point change invalidates only related evidence and requires corresponding rechecks. Avoid permanently blocking normal delivery. This synthetic positive text case establishes no actual media pass. |

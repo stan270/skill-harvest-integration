@@ -1,43 +1,43 @@
-# 项目整合包模板（v0）
+# Project integration package template (v0)
 
-- **目标项目与基线** <项目路径、基线版本、当前流程与相关目录>
-- **待补需求与约束** <具体缺口及验收条件、已有能力、技术栈与既定规矩，附依据>
-- **核验时间** <日期、时间、时区>
+- **Target project and baseline** <project path, baseline version, current workflow and relevant directories>
+- **Unmet needs and constraints** <specific gaps and acceptance criteria, existing capabilities, stack and standing rules, with evidence>
+- **Verification time** <date, time, time zone>
 
-## 接入清单
+## Integration list
 
-每项写明目标项目中的实际流程步骤和仓内目录或文件，以及候选的固定版本和来源。未钉版的候选标「待确认」。记录实际落地状态，标明已接入或待接入。
+For each item, specify the actual workflow step and repository directory or file in the target project, plus the candidate's pinned version and source. Mark unpinned candidates “Pending confirmation.” Record actual implementation status as integrated or pending integration.
 
-| 项目需求 | 项目流程步骤与目录／文件 | 候选与钉版 | 接入改动与取舍 | 项目验收与回滚 | 落地状态 |
+| Project need | Project workflow step and directory/file | Candidate and pin | Integration changes and tradeoffs | Project acceptance and rollback | Implementation status |
 | --- | --- | --- | --- | --- | --- |
-| <需求及项目依据> | <流程中的哪一步、仓内相对路径> | <来源链接、提交 SHA、发布版本与发布物摘要，或无版本号材料的内容摘要> | <如何接入、保留或舍弃哪些差异及理由> | <调用或输入、预期结果、实际证据或待验项、恢复到哪一版及方法> | <已接入／待接入> |
+| <need and project evidence> | <workflow step, repository-relative path> | <source link, commit SHA, release version and artifact digest, or content digest for unversioned materials> | <how to integrate, which differences to keep or discard and why> | <invocation or input, expected result, actual evidence or pending checks, version to restore and method> | <integrated/pending integration> |
 
-## 候选清单与适配证据
+## Candidates and fit evidence
 
-| 候选物及来源 | 核对时间与版本 | 一句话差异 | 项目适配门证据 | 本项目的取舍与理由 |
+| Candidate and source | Check time and version | Difference in one sentence | Project fit gate evidence | Decision for this project and reasons |
 | --- | --- | --- | --- | --- |
-| <对象与链接> | <时间、版本或待确认> | <相较现有方案能补足什么> | <各项取证、冲突与缺项> | <接入／待试接入／仅参考／不接入及理由> |
+| <item and link> | <time, version or pending confirmation> | <gap filled relative to current approach> | <evidence, conflicts and gaps per item> | <integrate/awaiting trial integration/reference only/decline and why> |
 
-## 开源工具试点记录
+## Open-source tool pilot record
 
-当场查 star、fork 和更新时间，注明时间字段含义、来源链接和查询时间。License 回到钉版原文核对。保留取不到的字段和原因。
+Look up stars, forks and update time during the task. State the time field's meaning, source link and query time. Check the original License at the pin. Retain unavailable fields with reasons.
 
-| 工具及版本 | Star／Fork／更新时间／License | 沙盒试装状态 | 环境、用例与实际证据 | 实测占用、卡点与清理 |
+| Tool and version | Stars/forks/update time/License | Sandbox trial status | Environment, case and actual evidence | Measured usage, blockers and cleanup |
 | --- | --- | --- | --- | --- |
-| <项目工具及钉版> | <实查值和链接> | <已验证可用／试装失败／静态核验> | <环境、命令、输入、预期和输出或未测原因> | <耗时、CPU、内存、磁盘、依赖、卡点和清理结果> |
+| <project tool and pin> | <observed values and links> | <verified usable/trial installation failed/static verification> | <environment, command, input, expectation and output or reason untested> | <elapsed time, CPU, memory, disk, dependencies, blockers and cleanup results> |
 
-沙盒结果只证明注明的版本、环境和用例。项目内的验收结果填在接入清单。
+Sandbox results cover only the stated version, environment and case. Enter in-project acceptance results in the integration list.
 
-## 筛掉名单与召回账
+## Exclusions and discovery log
 
-| 项目／来源 | 核对时间与版本 | 停在哪一步 | 判据与证据 |
+| Project/source | Check time and version | Stopping point | Criterion and evidence |
 | --- | --- | --- | --- |
-| <候选或线索> | <时间、版本或待确认> | <验真／门一静态／门二结构或安全> | <触发的排除或仅参考条款及证据链接> |
+| <candidate or lead> | <time, version or pending confirmation> | <verification/gate 1 static/gate 2 structure or safety> | <applicable exclusion or reference-only clause and evidence link> |
 
-试装失败或未测记在试点记录和接入取舍中。
+Record failed or unattempted trial installations in the pilot record and integration decisions.
 
-| 通道 | 查询式 | 命中 | 去重后新增 |
+| Channel | Query | Hits | New after deduplication |
 | --- | --- | --- | --- |
-| <通道名> | <实际查询式，未执行则注明原因> | <数量或未执行> | <数量或未执行> |
+| <channel name> | <actual query or reason skipped> | <count or not run> | <count or not run> |
 
-- **停搜依据与覆盖范围** <已查渠道、未查范围和停搜理由>
+- **Stopping rationale and coverage** <channels checked, unchecked scope and reason for stopping>

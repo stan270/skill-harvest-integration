@@ -1,20 +1,20 @@
-# 固定回归基准集（借 SkillsBench）
+# Fixed regression benchmark set (inspired by SkillsBench)
 
-试用记录是散例，基准集是固定考卷：同一个总控 skill 每次改版，用同一套任务重考，防改好 A 改坏 B。
+Trial records capture individual cases. Run the same benchmark tasks on every revision of a master skill to catch improvements to A that break B.
 
-## 建集（总控 skill 落成时同步建，存其 references/benchmark-set.md）
+## Build the set when creating the master skill and save it in references/benchmark-set.md
 
-- 先选 3–5 个任务，覆盖常用和容易选错的分支。至少有一个最小用例能沿核心流程产出 Skill 承诺的主要交付物。多个分支可共享参数化用例，复杂 Skill 可按需扩充。
-- 每个任务写死四样：输入（用户原话或等价表述）、期望行为（选哪个档/走哪几步/产出什么）、判过标准（可勾选的 3–5 条）、上次结果
-- 任务要小：一轮对话内能跑完；不依赖外部实时状态（价格、新闻类不进基准集）
+- Start with 3–5 tasks covering common branches and those prone to selection errors. At least one minimal case must produce the skill's promised main deliverable through the core workflow. Branches can share parameterized cases. Expand the set for complex skills as needed.
+- Fix four things per task — input (the user's words or equivalent), expected behavior (mode, steps and output), pass criteria (3–5 checkable items) and last result.
+- Keep tasks small enough for one conversation round and independent of live external state. Exclude prices and news.
 
-## 重跑（改版后、交付前）
+## Rerun after revisions and before delivery
 
-1. 逐个任务用当前版本执行，对照判过标准核对实际产物。
-2. 在基准表记下本轮日期、Skill 版本、运行环境、结果和证据。实际运行且达到判过标准时记「实测通过」。已执行但出错或未达标准时记「实测失败」。只做流程走查时记「仅走查」，并注明范围。用例未执行时记「未执行」，注明缺少的宿主、媒体工具或其他原因。走查和未执行均不计入实测通过数。
-3. 保留最近一次实测通过的记录及证据。同一用例曾在可比条件下实测通过、本轮实测失败时，记为回归，修复或向用户披露后交付。首次实测失败记为基线失败。
-4. 基准集本身要改（任务过时）时，单独说明变动，保留原用例的验证记录。
+1. Run each task with the current version and compare actual outputs against the pass criteria.
+2. Record the date, skill version, runtime environment, result and evidence in the benchmark table. Use “Passed in execution” for actual runs meeting the criteria and “Failed in execution” for errors or unmet criteria. Use “Walkthrough only” for a workflow review and state its scope. For “Not run,” name the missing host, media tool or other reason. Neither walkthroughs nor unexecuted cases count as passes.
+3. Retain the latest passing run and its evidence. If a case previously passed under comparable conditions and now fails in execution, record a regression and fix it or disclose it to the user before delivery. Record a failure on the first run as a baseline failure.
+4. If obsolete tasks require changes to the set itself, explain them separately and retain the original cases' verification records.
 
-## 交付时说明验证范围
+## State verification coverage at delivery
 
-至少一个核心用例实测通过后，才写「核心流程已实测」。如果只跑了部分步骤或用例，写清已验证的范围及卡点。若只做了静态检查或流程走查，可以交付并标明「仅静态核验」或「仅走查」。交付说明列出实测通过数、用例总数、未验证的范围及原因。[触发验证](integration-patterns.md#验证)单独记录。
+Write “Core workflow tested in practice” only after at least one core case passes in execution. For partial runs, specify verified steps or cases and blockers. Static checks or walkthroughs alone allow delivery labeled “Static verification only” or “Walkthrough only.” List actual passes, total cases, unverified scope and reasons. Record [trigger verification](integration-patterns.md#verification) separately.

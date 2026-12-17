@@ -1,18 +1,18 @@
-# 库盘点（季度，借 skillreaper / groundskeeper）
+# Quarterly library audit (inspired by skillreaper / groundskeeper)
 
-目标：已装 skill 不互相抢触发、不留僵尸索引。只提案、可逆优先、用户点名才动。
+Prevent installed skills from competing for triggers and remove stale index entries. Propose changes only, prefer reversible actions and act only on the user's explicit request.
 
-## 盘点步骤
+## Audit steps
 
-1. **列清单**。优先用当前环境提供的已装 Skill 列表。没有列表时，读取工作区和用户指定或已配置的 Skill 目录，记录名称、路径、用途和盘点范围。
-2. **标冷热**：按记忆与近期任务记录标：常用 / 偶尔 / 长期未触发（无记录的写「无依据」，不编造使用次数）
-3. **查重叠**：description 语义高度重合、或同领域索引类互相包含的，成组列出，标建议保留哪个及理由
-4. **出提案**：三类动作分开列——保留、合并（内容并入总控/索引，原文备份）、停用（移出触发面、文件保留在原地或归档目录）
-5. **执行**。按授权范围操作。优先用环境提供的停用功能，或移到该环境的发现范围之外，保留恢复路径。重新核对列表或触发结果。
-6. **留痕**。在用户指定的项目里记录日期、范围、清单和处理结果，供后续对比。
+1. **Inventory.** Prefer the environment's installed skill list. If unavailable, read the workspace and user-specified or configured skill directories. Record names, paths, purposes and audit scope.
+2. **Classify usage.** Use memory and recent task records to mark frequent, occasional or long dormant skills. Mark missing records “No evidence.” Never invent usage counts.
+3. **Check overlap.** Group skills with highly similar descriptions or overlapping indexes in the same domain. Recommend which to keep and explain why.
+4. **Propose actions.** List three actions separately — keep, merge (incorporate content into the master skill or index and back up originals), and disable (remove from trigger discovery while retaining files in place or in an archive directory).
+5. **Execute.** Stay within authorized scope. Prefer the environment's disable function or move skills outside its discovery scope. Preserve a recovery path. Recheck the list or trigger results.
+6. **Record.** Log date, scope, inventory and outcomes in the user-designated project for future comparison.
 
-## 红线
+## Hard limits
 
-- 将内置或受部署管理的 Skill 标为系统项，按当前环境支持的权限和管理方式处理。
-- 索引类 skill 看似重叠常是故意分层，先读本体确认再提合并
-- 没有使用记录 ≠ 没用：低频但关键的（如事故处理类）标「低频保留」，不进停用名单
+- Mark built-in or deployment-managed skills as system items. Follow the permissions and management methods supported by the environment.
+- Apparent overlap in index skills often reflects intentional layering. Read the skills themselves before proposing a merge.
+- Missing usage records do not imply lack of value. Mark rare but critical skills (such as incident handling) “Keep for occasional use” and exclude them from disablement.

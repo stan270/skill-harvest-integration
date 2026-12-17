@@ -1,15 +1,15 @@
-# 试用记录模板（借 deep-skill-finder 的 review 记录结构）
+# Trial record template (based on the deep-skill-finder review format)
 
-每次试跑候选 Skill，或总控 Skill 第一次处理真实任务时，留一张记录。放在本次任务的工作目录或用户维护的总控 Skill 内，按日期追加。
+Create a record for every candidate skill trial and for the first real task a master skill handles. Append by date in the task's working directory or the user-maintained master skill.
 
 ```
-## 试用记录 YYYY-MM-DD
-- 对象：<skill 名 / 总控 skill 名>（来源钉版：<repo>@<commit> 或 本地路径）
-- 使用场景：<这次拿它干了什么真活，一句话说清任务与约束>
-- 执行表现：<跑通没有；完成了哪几步；过了什么验证（触发实测/产物检查/用户验收）；卡点与异常>
-- 用户反馈：<用户原话要点：满意/否决及理由>
-- 风险与成本：<死接口、额外依赖、付费点、token/时间开销、能力边界——没有就写「未见」>
-- 结论：<留作证据供下次筛选引用的一句话：什么场景下它靠谱/不靠谱>
+## Trial record YYYY-MM-DD
+- Subject: <skill / master skill name> (pinned source: <repo>@<commit> or local path)
+- Scenario: <one sentence describing the real task and constraints>
+- Execution: <did it work, steps completed, verification passed (live trigger test/output check/user acceptance), blockers and exceptions>
+- User feedback: <key points in the user's words, approval/rejection and reasons>
+- Risks and costs: <dead interfaces, extra dependencies, paid features, token/time costs, capability limits — write “None observed” if absent>
+- Conclusion: <one sentence for future screening describing when it is reliable or unreliable>
 ```
 
-用法：下次同领域再找/再整合时，先读已有试用记录再定推荐序——场景相似的记录权重最高（见 search-and-screen.md 实测重排）。
+When searching or integrating again in the same domain, read past trial records before ranking recommendations. Give the greatest weight to similar scenarios (see reranking by practical evidence in search-and-screen.md).

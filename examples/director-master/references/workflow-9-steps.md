@@ -1,61 +1,61 @@
-# 通用导演流程 · 9 步详版
+# General directing workflow in 9 detailed steps
 
-每步写明：产物、关卡（不过不进下一步）、各家出处。整合自 cinematic-director（13 步）、film-director（4 步）、video-director（8 阶段）、video-shotcraft（阶段 0–7）、seedance-2.5-director（9 步＋终审）、shot-director（6 步）、visual-skills（戏剧优先路由）、xhs-visual-director（10 步，图文变体）。
+Each step specifies outputs, gates (pass before proceeding) and sources. Integrated from cinematic-director (13 steps), film-director (4 steps), video-director (8 stages), video-shotcraft (stages 0–7), seedance-2.5-director (9 steps plus final audit), shot-director (6 steps), visual-skills (drama-first routing) and xhs-visual-director (10 steps, illustrated variant).
 
-按本轮交付阶段取用步骤。需要图像、渲染、播放或剪辑工具的步骤见[任务路由](routing.md)。能力缺失时先交付可确认的文本方案，并注明哪些媒体产物尚待制作或验证。
+Use the steps appropriate to this round's delivery stage. See [task routing](routing.md) for steps requiring imaging, rendering, playback or editing tools. If capabilities are missing, first deliver the verifiable text plan and identify media outputs awaiting production or verification.
 
-## 1. 接单锁定 Intake
+## 1. Intake
 
-- 产物：brief 一页——戏剧核一句话、目的/观众/平台、时长、画幅、帧率感、声音政策、交付形态；推断项标「默认」
-- 关卡：最多一轮提问（≤6 问，每问给选项＋推荐）； brief 用户点头或自主模式记录 DECISION 后放行
-- 要点：有歧义时确认项目目标。如实注明缺失素材，可用待补素材说明占位。数字或界面演示有来源后再定稿。记录基准版本、验收范围、实际交付入口与授权边界；上传、发布或覆盖目标有歧义时先核对账号、服务、目录和授权，常规可逆检查自行推进。
+- Produce a one-page brief covering the dramatic core in one sentence, purpose/audience/platform, duration, aspect ratio, frame rate feel, sound policy and delivery format. Mark inferences “Default.”
+- Allow at most one round of questions (≤6 questions, each with options and a recommendation). Proceed after user approval of the brief or a recorded DECISION in autonomous mode.
+- Clarify ambiguous project goals. Identify missing assets accurately and use descriptions as placeholders if needed. Finalize numbers or interface demos only with sources. Record baseline version, acceptance scope, actual delivery entry point and authorization limits. For ambiguous upload, publication or overwrite targets, first confirm account, service, directory and authorization. Proceed independently with routine reversible checks.
 
-## 2. 拆解与节拍 Breakdown & Beats
+## 2. Breakdown & Beats
 
-- 产物：节拍表（每拍：事件、情绪转折、预计时长）；情绪弧线；高潮点与「未完成的事」
-- 关卡要求每拍带来新信息或改变情绪。需要快速切入的短视频，在第一秒安排可见动作、冲突或关键信息。
-- 要点：定三个时钟——故事时间、银幕时间、节奏（有音乐时锁节拍网格：一拍 = 60/BPM 秒）
+- Produce a beat sheet (event, emotional turn and estimated duration per beat), emotional arc, climax and “unfinished business.”
+- Require each beat to introduce information or shift emotion. For shorts needing a fast opening, put visible action, conflict or key information in the first second.
+- Set three clocks — story time, screen time and rhythm (with music, lock the beat grid at one beat = 60/BPM seconds).
 
-## 3. 定调与锁定表 Style & Lock
+## 3. Style & Lock
 
-- 产物包括风格方案、[资产锁定表](shot-card-and-lock-table.md)及连续性清单。
-- 关卡：出场资产各有锁定来源。仅做规划时可以用文字记录待补素材的具体要求。进入媒体制作前补齐所需的参考素材。
-- 要点：一致性靠参考不靠文字（film-director 核心思路 3）；锁样子，表演和状态留变化余地
+- Produce a style plan, [asset lock table](shot-card-and-lock-table.md) and continuity checklist.
+- Require a locked source for each asset appearing on screen. For planning alone, describe specific requirements for missing assets in text. Supply all necessary references before media production.
+- Ground consistency in references beyond words alone (film-director core idea 3). Lock appearance while allowing performance and state to change.
 
-## 4. 分镜表 Shot List
+## 4. Shot List
 
-- 产物是按[分镜卡](shot-card-and-lock-table.md)整理的分镜表。每镜标注前后镜接法，按题材选择硬切、遮挡、匹配、闪白、续写、推镜穿越、媒介转变或穿门洞等。
-- 关卡（三项硬审计）：①时间段连续无缝、加总 = 总时长；②台词按约 2.5–2.8 词/秒（中文按字数另计）能在段内说完并留反应时间；③每镜只有一个主运镜（最多两个且有触发点），运镜写全起止帧与速度
-- 先建立空间关系，再安排动作。宽镜头给出尺度参照。首帧按交付场景设计，刻意使用黑场时写明它在叙事或转场中的用途。
+- Build the shot list from [shot cards](shot-card-and-lock-table.md). Specify transitions to and from each shot according to genre, including hard cuts, occlusion, match cuts, white flashes, continuation, push-through, medium changes or doorway passage.
+- Apply three mandatory audits. ① Intervals are continuous and seamless and sum to total duration. ② Dialogue fits at about 2.5–2.8 words/second (count Chinese characters separately) with time for reactions. ③ Each shot has one primary camera move (at most two moves with a trigger point). Specify start and end frames and speed in full.
+- Establish spatial relationships before staging action. Give scale references in wide shots. Design the first frame for the delivery context. For intentional black frames, explain their narrative or transition purpose.
 
-## 5. 先图后片 Proof（关卡步）
+## 5. Proof before video (gate)
 
-- 产物：定妆图（每角色/每状态一套）、关键帧（需固定开头的镜头）、styleframe（代码视频）
-- 关卡：生成前逐张确认关键帧是否满足项目要求。新角色需要与已有角色区分时，可并排检查轮廓。若只有文本输出能力，交付样帧说明与验收条件。
-- 要点：能在生成前定的都先定，定得越多重抽越少；想留意外就明确留白并先拍小样。高风险运动在昂贵建模/生成之前用白模或低成本预演检查起点、中点、终点、方向、尺度参照、机位和出框点；静帧只能证明静态条件。
+- Produce character look images (one set per character/state), keyframes (shots requiring a fixed opening) and style frames (code-rendered video).
+- Before generation confirm each keyframe meets project requirements. When new characters need to stand apart from existing ones, compare silhouettes side by side if useful. With text output alone, deliver sample frame descriptions and acceptance criteria.
+- Decide everything possible before generation to reduce rerolls. Explicitly leave room for desired surprises and shoot a small sample first. Before expensive modeling/generation, preview high-risk motion with a white model or low-cost rehearsal. Check start, midpoint, end, direction, scale reference, camera position and exit point. Stills establish only static conditions.
 
-## 6. 提示词适配 Prompt
+## 6. Prompt adaptation
 
-- 产物：每单元一份提示词稿（先自家结构，后模型语法版）
-- 关卡：已指定工具时，按可用的官方资料核查语法和素材引用规则。用户定稿后原样传入。
-- 要点：按全局意图、素材绑定、时间顺序、声音、连续性和限制组织提示词。续写标明在原片前接还是后接，并记录对应首帧或尾帧。每段带齐连续性要求。
+- Produce one prompt draft per unit, first in the internal structure and then in model syntax.
+- For a specified tool, check syntax and asset reference rules against available official documentation. Pass user-finalized wording through unchanged.
+- Organize prompts by global intent, asset bindings, chronology, sound, continuity and constraints. For continuation, identify whether to prepend or append and record the corresponding first or last frame. Include complete continuity requirements in each segment.
 
-## 7. 生成即检 Generate & Check
+## 7. Generate & Check
 
-- 产物：分段成片＋每段抽帧自查记录（吃进了什么、偏了什么）
-- 关卡：每段生成完马上查，不合格当场处置（重拍/改一处再拍/留给后期），不许攒到最后一起爆
-- 要点：关键镜头多版本挑优；抽帧看原尺寸帧；生成先求对、再求好，预算边拍边调往高潮镜倾斜。相同条件（前情、时长、声音等）做 A/B，比较一个关键变量。
-- 局部关卡：记录批准的镜头/时码、样片版本、已验维度、未验维度、锁定项及下一段范围。默认用 3–6 秒带声样片（按镜头长度调整，静音项目遵循声音政策）含前一镜末尾及下一镜的动作结果；静音看动作、开声听接点，要求一镜到底时连续播放验相机与运动。批准只覆盖已验范围和维度；下一段及新接缝重新验，不因首段通过批量扩展，不把静态检查冒充动态/听音检查。档案素材在总装前核对原片时码、完整动作、原生画幅/清晰度、标记及出处。
+- Produce finished segments and a frame-sampling review record for each (what was followed and where it diverged).
+- Check each segment immediately after generation. Address failures on the spot (reshoot/change one thing and reshoot/defer to post). Never accumulate problems until the end.
+- Choose among multiple versions of key shots. Inspect extracted frames at native size. Prioritize correctness before polish and adjust the budget as you shoot to favor climax shots. For A/B comparisons, hold conditions constant (preceding context, duration, sound, etc.) and vary one key factor.
+- For partial approval, log approved shots/timecodes, sample version, verified and unverified dimensions, locked items and next segment scope. Default to a 3–6 second sample with sound (adjust for shot length and follow sound policy for silent projects), including the previous shot's ending and the next shot's action result. Watch motion muted, listen to the join with sound on, and play continuously to verify camera and movement for a continuous take. Approval covers only the verified scope and dimensions. Recheck the next segment and new joins. Never expand in bulk based on first-segment approval or present static inspection as motion or listening checks. Before final assembly, verify archival footage against original timecodes, complete action, native aspect ratio/resolution, markings and provenance.
 
-## 8. 声音与剪辑 Sound & Edit
+## 8. Sound & Edit
 
-- 产物：声音方案（时钟源、BGM 政策、对白/旁白、环境音与 SFX 来源）＋剪辑成片
-- 关卡：照分镜表「接」列剪，逐个核查接缝的亮度、构图与动作是否连续。声音沿用项目约定，例如先留环境音，再统一加背景音乐。
-- 要点：节奏、变速、画幅、调色、局部修补都在这步统一做，不回生成端反复重抽
-- 含声成片按[分段响度检查](qc-checklist.md#分段响度检查)从最终混音导出物量测全片和关键段（旁白、最轻动作、高潮/最大声、转场），记录实际听音与指标；重混或重导后复测受影响段及全片，不以全片均值替代局部。
+- Produce a sound plan (clock source, BGM policy, dialogue/narration, ambience and SFX sources) and edited film.
+- Cut according to the shot list's “Transition” column. Check brightness, composition and action continuity at every join. Follow project sound agreements, e.g. retain ambience first and add background music across the film later.
+- Handle rhythm, speed changes, aspect ratio, grading and local repairs together here. Avoid repeated regeneration.
+- For finished films with sound, follow the [segment loudness checks](qc-checklist.md#segment-loudness-checks) on the final mix export. Measure the whole film and key segments (narration, quietest action, climax/loudest passage, transitions). Record actual listening and metrics. After remixing or re-exporting, retest affected segments and the whole film. Never substitute the whole-film average for local measurements.
 
-## 9. 终检与修复循环 QC Loop
+## 9. QC Loop and repairs
 
-- 产物是按[终检清单](qc-checklist.md)整理的报告。需要修复时附修复卡。
-- 关卡：必修项待修或未验证均不得标为终验通过；可交明确标注的待验样片或文本交接，但不得冒充验收成片；修复一次一个变量，范围外画面不许动，改完复检并对比范围外一致性
-- 要点：分别记录已通过、待修、未验证和不适用的项目。无法播放或听音时，注明音频、口型、动态连续性等对应项未验证。按[版本与真实入口检查](qc-checklist.md#版本与真实入口检查)建立交付清单，核对重跑入口、实际音轨/资产、成片及当前时码署名；核对授权后从实际交付链接或路径回读，按接收方使用方式验证播放。重混、剪辑、重新编码或换交付入口后使受影响证据失效并复验，不能只重发链接。
+- Produce a report using the [final checklist](qc-checklist.md). Attach repair cards when fixes are needed.
+- Block final acceptance for required items needing repair or unverified. Clearly labeled samples awaiting verification or text handoffs are allowed. Never present them as accepted finished films. Change one variable per fix, leave images outside scope untouched, recheck and compare consistency outside scope.
+- Record passed, needs repair, unverified and not applicable items separately. If playback or listening is unavailable, mark corresponding items such as audio, lip sync and motion continuity unverified. Build a delivery manifest per the [version and actual delivery checks](qc-checklist.md#version-and-actual-delivery-checks). Verify rerun entry point, actual tracks/assets, finished film and credits at current timecodes. After checking authorization, read back from the actual delivery link or path and verify playback as the recipient would use it. After remixing, editing, re-encoding or changing the delivery entry point, invalidate affected evidence and recheck. Resending the link alone is insufficient.

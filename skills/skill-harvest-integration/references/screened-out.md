@@ -1,11 +1,11 @@
-# 已筛名单（筛掉的仓与理由，新一轮搜索先比对）
+# Excluded repositories and reasons (compare first in a new search)
 
-按[复用与重新核对规则](search-and-screen.md#已筛名单防重复劳动)检查本轮候选，并把新增结果和核对日期记在本次任务的清单里。下表为导演案例的历史线索，所有条目均未钉版，使用前重新核验。
+Check current candidates under the [reuse and recheck rules](search-and-screen.md#prior-exclusions). Log new results and check dates in this task's list. The table contains historical leads from the directing example. All entries are unpinned and require reverification before use.
 
-| 仓 | 筛掉日期 | 当时 HEAD | 理由 |
+| Repository | Exclusion date | HEAD at the time | Reason |
 |---|---|---|---|
-| HaoXuanAce/seedance-2.5-director | 2026-12-02 | 未钉（4★） | 同名仓取舍：被 liyue-aigc 版（877★）替代，且久未更新 |
-| CMDR7/Generative-Media-Skills | 2026-12-02 | 未钉（1★） | 核心能力绑付费 API，无免费路径 |
-| langfuse/langfuse | 2026-12-02 | 未钉（38k★） | 验真不过：LLM 工程平台，不是 skill 本体，只算线索 |
-| LibreChat-AI/LibreChat | 2026-12-02 | 未钉（47k★） | 验真不过：聊天平台产品，不是 skill 本体 |
-| morluto/rea 等 topic 噪声仓 | 2026-12-02 | 未钉 | topic 通道误召回，与 skill 无关 |
+| HaoXuanAce/seedance-2.5-director | 2026-12-02 | Unpinned (4★) | Same-name choice — superseded by the liyue-aigc version (877★) and long overdue for updates |
+| CMDR7/Generative-Media-Skills | 2026-12-02 | Unpinned (1★) | Core capability required a paid API with no free route |
+| langfuse/langfuse | 2026-12-02 | Unpinned (38k★) | Failed verification as a skill. An LLM engineering platform, usable only as a lead |
+| LibreChat-AI/LibreChat | 2026-12-02 | Unpinned (47k★) | Failed verification as a skill. A chat platform product |
+| Irrelevant topic results such as morluto/rea | 2026-12-02 | Unpinned | False positives in the topic channel, unrelated to skills |

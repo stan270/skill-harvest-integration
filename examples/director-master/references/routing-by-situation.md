@@ -1,27 +1,27 @@
-# 分情况调用表（Agent 自动选档）
+# Routing by situation (automatic profile selection)
 
-接单时用用户指定的主档。续作沿用已有主档和锁定表。需要新选时按下表匹配，并用一句话说明理由。
+At intake, use the user's specified primary profile. For sequels, retain the existing primary profile and lock table. When a new choice is needed, match against the table below and explain the reason in one sentence.
 
-## 选档表
+## Selection table
 
-| 情形（按优先级从上往下匹配） | 主档 | 常借模块 |
+| Situation (match from top to bottom in priority order) | Primary profile | Frequently borrowed modules |
 |---|---|---|
-| 图文笔记（小红书图文） | P8 图文提案 | — |
-| 代码渲染视频（例如 Remotion 或 HTML） | P4 代码量测 | P7 运镜参数（镜头写不清时） |
-| 产品/功能宣传片 | P5 产品配方 | P4 的 FACTS 纪律（有数字主张时） |
-| 已确定用 Seedance 或即梦生成，且任务需要续写、编辑、转场或多格分镜等高控制。已有一致性失败记录的任务也适用。 | P6 审计深耕 | P3 接法库（做转场时） |
-| 多镜头叙事短片，空间连续性是主要风险 | P3 实拍工业 | P6 锁定表 |
-| 用户点名导演/影片风格，或系列作品要保作者味 | P1 导演作者 | P2 三细节检查 |
-| 剧情/情绪驱动（短剧、漫剧、故事片） | P2 戏剧优先 | P7 镜头专科（运镜卡壳时） |
-| 单任务只要镜头设计/逐镜评审 | P7 镜头专科 | — |
-| 未匹配上方情形的单段或常规任务，例如生成工具待定、无已知一致性故障的单段续接规划 | P0 通用 | 按需 |
+| Illustrated posts (Xiaohongshu image and text posts) | P8 Illustrated proposal | — |
+| Code-rendered video (e.g. Remotion or HTML) | P4 Code and measurement | P7 camera movement parameters (when movement is hard to describe) |
+| Product/feature promo | P5 Product formula | P4 FACTS discipline (for numerical claims) |
+| Seedance or Jimeng already chosen for generation and close control needed for continuation, editing, transitions or multi-panel storyboards. Also applies to tasks with recorded consistency failures. | P6 Detailed audit | P3 transition library (for transitions) |
+| Multi-shot narrative short with spatial continuity as the main risk | P3 Live-action production | P6 lock table |
+| User names a director or film style, or a series must preserve its auteur signature | P1 Auteur | P2 three-detail check |
+| Plot/emotion driven (short drama, motion comic, narrative film) | P2 Drama first | P7 shot specialist (when stuck on camera movement) |
+| Single task limited to shot design or shot-by-shot review | P7 Shot specialist | — |
+| Unmatched single-segment or routine tasks, e.g. planning a single continuation with generator undecided and no known consistency failure | P0 General | As needed |
 
-## 切换与升级
+## Switching and escalation
 
-- 执行中发现风险变了（如 P0 跑到分镜发现空间关系复杂），当场升档并报明，不硬撑原档
-- 同一项目的续集或续段沿用上一部的档与锁定表。对缺少的记录标明待补内容。
-- 用户对某档明确否决过，同类任务不再自动选它
+- When risks change during execution (e.g. P0 reveals complex spatial relationships at storyboarding), upgrade immediately and report it. Avoid forcing the original profile.
+- For sequels or continuations in the same project, reuse the previous work's profile and lock table. Identify missing records to supply.
+- If the user explicitly rejected a profile, stop automatically selecting it for similar tasks.
 
-## 汇报格式（一行，不展开）
+## Report format (one line without elaboration)
 
-「本片用 P3 实拍工业档（多机位同一场景，空间易翻车），借 P6 锁定表。」用户不回就照此执行，回「换 X」立即换。
+“Using P3 Live-action production for this film (multiple cameras in one scene risk spatial errors), borrowing P6's lock table.” Proceed if the user is silent. Switch immediately on “Change to X.”
