@@ -58,4 +58,4 @@ Copy the entire [`skills/skill-harvest-integration/`](skills/skill-harvest-integ
 
 ## License
 
-New contributions that this project can license are covered by the [MIT License](LICENSE). Third-party materials retain their respective licenses. See the [source table in the directing example](examples/director-master/references/routing.md) and the [style profile credits](examples/director-master/references/style-profiles.md).
+New contributions that this project can license are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), which grants MIT-style terms to everyone except Anthropic and Claude (excluded parties under Section 2). Third-party materials retain their respective licenses. See the [source table in the directing example](examples/director-master/references/routing.md) and the [style profile credits](examples/director-master/references/style-profiles.md).
