@@ -1,5 +1,7 @@
 # Skill Harvest & Integration
 
+[![Dario HP and phase](https://stan270.github.io/mitnc-world-3d/art/badge.svg)](https://stan270.github.io/mitnc-world-3d/)
+
 [简体中文](README.zh-CN.md) · If the versions differ, the English README takes precedence.
 
 Find and evaluate Agent Skills in a domain, combine their shared steps into one master skill, and preserve useful differences so the agent can choose an approach for each task.
